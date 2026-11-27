@@ -1,0 +1,1999 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>اختبارات الفصل السادس: السياسات الحكومية — نمط اختبار جيميني (114 سؤال)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0b0f19;
+  --surface: #131926;
+  --surface-2: #1a2234;
+  --surface-hover: #212c42;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.3);
+  --text: #eef2f6;
+  --text-muted: #94a3b8;
+  --primary: #4da3ff;
+  --gemini-grad: linear-gradient(135deg, #4285f4, #9b72cb, #d96570);
+  --gemini-soft: linear-gradient(135deg, rgba(66,133,244,0.16), rgba(155,114,203,0.14));
+  --accent: #a78bfa;
+  --success: #22c55e;
+  --success-text: #86efac;
+  --success-bg: rgba(34, 197, 94, 0.12);
+  --success-border: rgba(34, 197, 94, 0.55);
+  --danger: #f43f5e;
+  --danger-text: #fda4af;
+  --danger-bg: rgba(244, 63, 94, 0.12);
+  --danger-border: rgba(244, 63, 94, 0.55);
+  --warning: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.14);
+  --shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+  --radius: 18px;
+  --font-scale: 1;
+}
+
+[data-theme="light"] {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --surface-hover: #eef4ff;
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --text: #111827;
+  --text-muted: #4b5563;
+  --primary: #1a73e8;
+  --gemini-soft: linear-gradient(135deg, rgba(66,133,244,0.1), rgba(155,114,203,0.09));
+  --success: #16a34a;
+  --success-text: #15803d;
+  --success-bg: rgba(22, 163, 74, 0.09);
+  --success-border: rgba(22, 163, 74, 0.55);
+  --danger: #dc2626;
+  --danger-text: #b91c1c;
+  --danger-bg: rgba(220, 38, 38, 0.08);
+  --danger-border: rgba(220, 38, 38, 0.5);
+  --warning: #d97706;
+  --warning-bg: rgba(217, 119, 6, 0.11);
+  --shadow: 0 8px 26px rgba(15, 23, 42, 0.07);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+body {
+  font-family: 'Cairo', 'Tajawal', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.65;
+  font-size: calc(15px * var(--font-scale));
+  transition: background 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 12% 8%, rgba(66, 133, 244, 0.09), transparent 38%),
+              radial-gradient(circle at 88% 85%, rgba(155, 114, 203, 0.09), transparent 38%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.app-wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 14px 56px;
+}
+
+/* Top Navbar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(11, 15, 25, 0.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  margin: 0 -14px 18px;
+  padding: 10px 14px;
+}
+[data-theme="light"] .topbar { background: rgba(255, 255, 255, 0.9); }
+
+.topbar-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.brand-spark {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--gemini-grad);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 900;
+  box-shadow: 0 4px 16px rgba(66, 133, 244, 0.32);
+}
+.brand-title { font-weight: 800; font-size: 1rem; line-height: 1.2; }
+.brand-sub { font-size: 0.72rem; color: var(--text-muted); font-weight: 600; }
+
+.top-actions { display: flex; align-items: center; gap: 6px; }
+
+.icon-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 11px;
+  padding: 7px 11px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.18s;
+}
+.icon-btn:hover { border-color: var(--primary); background: var(--surface-hover); }
+
+/* Views */
+.view { display: none; animation: fadeIn 0.25s ease; }
+.view.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+}
+
+/* Hero Banner */
+.hero-card {
+  background: var(--gemini-soft), var(--surface);
+  border: 1px solid rgba(77, 163, 255, 0.28);
+}
+.hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.rank-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: rgba(77, 163, 255, 0.14);
+  border: 1px solid rgba(77, 163, 255, 0.35);
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 0.8rem;
+}
+.xp-bar-wrap {
+  background: rgba(148, 163, 184, 0.16);
+  height: 9px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 7px;
+}
+.xp-bar-fill {
+  height: 100%;
+  background: var(--gemini-grad);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+.stat-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 10px 8px;
+  text-align: center;
+}
+.stat-val { font-size: 1.25rem; font-weight: 900; color: var(--primary); line-height: 1.2; }
+.stat-val.green { color: var(--success); }
+.stat-val.red { color: var(--danger); }
+.stat-val.amber { color: var(--warning); }
+.stat-lbl { font-size: 0.73rem; color: var(--text-muted); font-weight: 700; margin-top: 2px; }
+
+.sec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 22px 0 12px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.sec-title { font-size: 1.05rem; font-weight: 800; display: flex; align-items: center; gap: 7px; }
+
+/* Pills & Buttons */
+.pill {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(77, 163, 255, 0.14);
+  color: var(--primary);
+}
+.pill.green { background: var(--success-bg); color: var(--success); }
+.pill.red { background: var(--danger-bg); color: var(--danger); }
+.pill.amber { background: var(--warning-bg); color: var(--warning); }
+
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 0.87rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.18s;
+}
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(66, 133, 244, 0.28);
+}
+[data-theme="dark"] .btn-primary { background: #4285f4; }
+.btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.btn-gemini {
+  background: var(--gemini-grad);
+  color: #fff;
+  box-shadow: 0 5px 16px rgba(155, 114, 203, 0.3);
+}
+.btn-gemini:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+}
+.btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+.btn-success { background: var(--success); color: #fff; }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-sm { padding: 7px 13px; font-size: 0.78rem; }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none !important; }
+
+/* Quick Smart Cards */
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 11px;
+}
+.quick-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.quick-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  background: var(--surface-2);
+}
+.quick-top { display: flex; justify-content: space-between; align-items: center; }
+.quick-ico { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; font-size: 1.2rem; }
+.quick-title { font-weight: 800; font-size: 0.94rem; }
+.quick-desc { font-size: 0.77rem; color: var(--text-muted); line-height: 1.5; }
+
+/* Models Grid */
+.models-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 12px;
+}
+.model-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: all 0.2s;
+}
+.model-card:hover { border-color: var(--primary); }
+.model-name { font-weight: 800; font-size: 0.95rem; }
+.model-desc { font-size: 0.77rem; color: var(--text-muted); margin-top: 4px; }
+.mini-bar { height: 6px; background: rgba(148, 163, 184, 0.16); border-radius: 999px; overflow: hidden; }
+.mini-bar > div { height: 100%; background: var(--gemini-grad); border-radius: 999px; }
+
+/* ==================== GEMINI QUIZ INTERFACE ==================== */
+.gq-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.gq-score-pills {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.live-pill.ok { border-color: rgba(34, 197, 94, 0.4); color: var(--success); }
+.live-pill.err { border-color: rgba(244, 63, 94, 0.4); color: var(--danger); }
+
+.timer-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(77, 163, 255, 0.14);
+  border: 1px solid rgba(77, 163, 255, 0.32);
+  font-weight: 900;
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+}
+.timer-box.urgent {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: var(--danger);
+  animation: pulse 1s infinite;
+}
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+
+/* Gemini segmented progress bar */
+.gq-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.gq-progress-track {
+  flex: 1;
+  height: 7px;
+  background: rgba(148, 163, 184, 0.18);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.gq-progress-fill {
+  height: 100%;
+  background: var(--gemini-grad);
+  border-radius: 999px;
+  transition: width 0.35s cubic-bezier(.4,0,.2,1);
+}
+.gq-progress-num {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Gemini Question Card */
+.gq-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 22px 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+
+.gq-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.gq-meta-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.gq-tools { display: flex; gap: 6px; }
+.tool-chip {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.16s;
+}
+.tool-chip:hover { border-color: var(--primary); color: var(--text); }
+.tool-chip.flagged { background: var(--warning-bg); border-color: var(--warning); color: var(--warning); }
+.tool-chip.saved { background: rgba(77, 163, 255, 0.15); border-color: var(--primary); color: var(--primary); }
+
+.gq-question-text {
+  font-size: 1.22rem;
+  font-weight: 800;
+  line-height: 1.75;
+  margin-bottom: 18px;
+  color: var(--text);
+}
+
+/* Gemini Option Cards (with inline feedback & explanation inside!) */
+.gq-options {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.gq-option-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+
+.gq-option {
+  flex: 1;
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.gq-option-btn {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.97rem;
+  font-weight: 700;
+  padding: 14px 15px;
+  text-align: right;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.gq-option-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+.gq-letter {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border-radius: 10px;
+  background: rgba(148, 163, 184, 0.14);
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: 0.88rem;
+  transition: all 0.2s;
+}
+.gq-status-icon {
+  font-size: 1.15rem;
+  font-weight: 900;
+  min-width: 24px;
+  text-align: center;
+}
+
+.gq-option:not(.locked):hover {
+  border-color: var(--primary);
+  background: var(--surface-hover);
+}
+.gq-option.selected {
+  border-color: var(--primary);
+  background: rgba(77, 163, 255, 0.12);
+}
+.gq-option.selected .gq-letter { background: var(--primary); color: #fff; }
+
+/* Gemini Exact Correct & Wrong Option Cards */
+.gq-option.is-correct {
+  border-color: var(--success-border) !important;
+  background: var(--success-bg) !important;
+}
+.gq-option.is-correct .gq-letter {
+  background: var(--success) !important;
+  color: #fff !important;
+}
+.gq-option.is-wrong {
+  border-color: var(--danger-border) !important;
+  background: var(--danger-bg) !important;
+}
+.gq-option.is-wrong .gq-letter {
+  background: var(--danger) !important;
+  color: #fff !important;
+}
+.gq-option.dimmed {
+  opacity: 0.52;
+}
+.gq-option.struck {
+  opacity: 0.42;
+}
+.gq-option.struck .gq-opt-text {
+  text-decoration: line-through;
+}
+
+/* Inline Gemini Explanation Drawer inside the option card */
+.gq-inline-feedback {
+  padding: 0 15px 14px 15px;
+  margin-top: -2px;
+  animation: slideDown 0.24s ease;
+}
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.gq-fb-divider {
+  height: 1px;
+  background: rgba(148, 163, 184, 0.2);
+  margin-bottom: 10px;
+}
+.gq-fb-title {
+  font-size: 0.88rem;
+  font-weight: 900;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.gq-option.is-correct .gq-fb-title { color: var(--success-text); }
+.gq-option.is-wrong .gq-fb-title { color: var(--danger-text); }
+.gq-fb-text {
+  font-size: 0.88rem;
+  line-height: 1.72;
+  color: var(--text);
+  opacity: 0.94;
+}
+
+.strike-btn {
+  width: 36px;
+  height: 54px;
+  border-radius: 13px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 800;
+  transition: 0.15s;
+}
+.strike-btn:hover { border-color: var(--danger); color: var(--danger); }
+.strike-btn.active { background: var(--danger-bg); border-color: var(--danger); color: var(--danger); }
+
+/* Gemini Hint Accordion */
+.gq-hint-area {
+  margin-top: 16px;
+}
+.gq-hint-btn {
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  transition: background 0.18s;
+}
+.gq-hint-btn:hover { background: rgba(77, 163, 255, 0.1); }
+.gq-hint-box {
+  margin-top: 8px;
+  padding: 12px 15px;
+  border-radius: 13px;
+  background: var(--gemini-soft);
+  border: 1px solid rgba(77, 163, 255, 0.28);
+  font-size: 0.87rem;
+  line-height: 1.65;
+  display: none;
+  animation: slideDown 0.2s ease;
+}
+.gq-hint-box.open { display: block; }
+
+/* Quiz Bottom Nav */
+.gq-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.ltr-math {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  font-weight: 800;
+}
+
+/* Setup & Modals */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.72);
+  backdrop-filter: blur(6px);
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+.modal-backdrop.open { display: flex; }
+.modal-box {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 530px;
+  max-height: 86vh;
+  overflow-y: auto;
+  padding: 20px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+}
+
+.opt-group {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.opt-label { font-size: 0.8rem; font-weight: 800; color: var(--text-muted); margin-bottom: 8px; display: block; }
+.seg-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg-btn {
+  flex: 1;
+  min-width: 68px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s;
+}
+.seg-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.toggle-row:last-child { border-bottom: none; }
+.switch { position: relative; width: 44px; height: 24px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute; inset: 0; background: rgba(148, 163, 184, 0.3);
+  border-radius: 999px; cursor: pointer; transition: 0.2s;
+}
+.slider::before {
+  content: ""; position: absolute; height: 18px; width: 18px; right: 3px; bottom: 3px;
+  background: #fff; border-radius: 50%; transition: 0.2s;
+}
+.switch input:checked + .slider { background: var(--primary); }
+.switch input:checked + .slider::before { transform: translateX(-20px); }
+
+/* Question Map */
+.qmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+  gap: 7px;
+  margin-top: 12px;
+}
+.qmap-cell {
+  height: 40px;
+  border-radius: 11px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 0.84rem;
+  cursor: pointer;
+  position: relative;
+}
+.qmap-cell.current { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(77, 163, 255, 0.35); }
+.qmap-cell.answered { background: rgba(77, 163, 255, 0.22); border-color: var(--primary); }
+.qmap-cell.correct { background: var(--success-bg); border-color: var(--success); color: var(--success); }
+.qmap-cell.wrong { background: var(--danger-bg); border-color: var(--danger); color: var(--danger); }
+.qmap-cell.flagged::after { content: "🚩"; position: absolute; top: -6px; left: -4px; font-size: 0.64rem; }
+
+/* Results View */
+.result-hero { text-align: center; padding: 24px 16px; }
+.ring-wrap { position: relative; width: 148px; height: 148px; margin: 0 auto 14px; }
+.ring-wrap svg { transform: rotate(-90deg); width: 148px; height: 148px; }
+.ring-bg { fill: none; stroke: rgba(148, 163, 184, 0.18); stroke-width: 12; }
+.ring-val { fill: none; stroke: var(--primary); stroke-width: 12; stroke-linecap: round; transition: stroke-dashoffset 0.8s ease; }
+.ring-text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ring-pct { font-size: 2rem; font-weight: 900; line-height: 1.1; }
+.ring-grade { font-size: 0.82rem; font-weight: 800; color: var(--text-muted); }
+
+.filter-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+.ftab {
+  padding: 6px 13px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text-muted); font-family: inherit;
+  font-size: 0.8rem; font-weight: 700; cursor: pointer;
+}
+.ftab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+.review-item {
+  border: 1px solid var(--border); border-radius: 14px; padding: 14px;
+  margin-bottom: 11px; background: var(--surface-2);
+}
+.review-item.r-correct { border-right: 4px solid var(--success); }
+.review-item.r-wrong { border-right: 4px solid var(--danger); }
+.review-item.r-skip { border-right: 4px solid var(--warning); }
+
+/* Search & Bank */
+.search-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+.input-field {
+  flex: 1; min-width: 190px; background: var(--surface); border: 1px solid var(--border-strong);
+  color: var(--text); border-radius: 12px; padding: 10px 14px; font-family: inherit;
+  font-size: 0.9rem; outline: none;
+}
+.input-field:focus { border-color: var(--primary); }
+select.input-field { flex: 0 1 230px; cursor: pointer; }
+
+.hist-list { display: flex; flex-direction: column; gap: 8px; }
+.hist-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  flex-wrap: wrap; padding: 11px 14px; border-radius: 12px;
+  background: var(--surface-2); border: 1px solid var(--border); font-size: 0.84rem;
+}
+
+.toast {
+  position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(90px);
+  background: #0f172a; color: #fff; border: 1px solid var(--primary);
+  padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.85rem;
+  z-index: 200; box-shadow: 0 10px 30px rgba(0,0,0,0.45); transition: transform 0.25s ease;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+@media (max-width: 640px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .gq-question-text { font-size: 1.07rem; }
+  .gq-card { padding: 16px 14px; }
+  .gq-option-btn { padding: 12px 12px; font-size: 0.91rem; }
+  .brand-sub { display: none; }
+}
+
+@media print {
+  body { background: #fff !important; color: #000 !important; }
+  body::before, .topbar, .no-print { display: none !important; }
+  .card, .review-item, .gq-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; background: #fff !important; color: #000 !important; page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar no-print">
+  <div class="topbar-inner">
+    <div class="brand" onclick="goHomeConfirm()">
+      <div class="brand-spark">✦</div>
+      <div>
+        <div class="brand-title">الفصل السادس: السياسات الحكومية</div>
+        <div class="brand-sub">نمط اختبار جيميني التفاعلي • صفحات 37–44 (114 سؤال)</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn" onclick="cycleFont()" title="تغيير حجم الخط">أ+</button>
+      <button class="icon-btn" id="btnSound" onclick="toggleSound()" title="الصوت">🔊</button>
+      <button class="icon-btn" id="btnTheme" onclick="toggleTheme()" title="الوضع الليلي/النهاري">☀️</button>
+      <button class="icon-btn" onclick="openStudyView()" title="بنك الأسئلة الكامل">📚 البنك</button>
+    </div>
+  </div>
+</div>
+
+<div class="app-wrap">
+
+  <!-- ==================== HOME VIEW ==================== -->
+  <section id="view-home" class="view active">
+
+    <div class="card hero-card">
+      <div class="hero-top">
+        <div>
+          <div style="font-size:1.15rem; font-weight:900; margin-bottom:3px;">✦ اختبارات الفصل السادس: السياسات الحكومية</div>
+          <div style="font-size:0.83rem; color:var(--text-muted);">اضغط الإجابة ليظهر لك فوراً (صح أو خطأ) مع شرح الإجابة الصحيحة + زر تلميح لكل سؤال</div>
+        </div>
+        <div class="rank-badge" id="rankBadge">🏅 مبتدئ سياسات • المستوى 1</div>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:700; color:var(--text-muted);">
+        <span id="xpLabel">0 XP</span>
+        <span id="nextRankLabel">المستوى التالي: 100 XP</span>
+      </div>
+      <div class="xp-bar-wrap"><div class="xp-bar-fill" id="xpBar" style="width:0%"></div></div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" id="stMastered">0/114</div>
+          <div class="stat-lbl">أسئلة مُتقنة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val green" id="stAccuracy">0%</div>
+          <div class="stat-lbl">نسبة الدقة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val red" id="stMistakes">0</div>
+          <div class="stat-lbl">أخطاء للمراجعة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val amber" id="stStreak">0 🔥</div>
+          <div class="stat-lbl">أطول سلسلة صح</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec-head">
+      <div class="sec-title">⚡ ابدأ بسرعة (نمط جيميني المباشر)</div>
+      <button class="btn btn-outline btn-sm" onclick="openCustomSetup()">⚙️ تخصيص الاختبار</button>
+    </div>
+
+    <div class="quick-grid">
+      <div class="quick-card" onclick="startAllGemini()">
+        <div class="quick-top">
+          <div class="quick-ico" style="background:rgba(77,163,255,0.16); color:var(--primary);">✦</div>
+          <span class="pill">114 سؤال</span>
+        </div>
+        <div class="quick-title">الاختبار الشامل الكامل</div>
+        <div class="quick-desc">كل أسئلة الفصل السادس (صفحات 37–44) بالتصحيح الفوري والشرح والتلميح لكل سؤال.</div>
+      </div>
+
+      <div class="quick-card" onclick="startQuickRandom()">
+        <div class="quick-top">
+          <div class="quick-ico" style="background:rgba(167,139,250,0.16); color:var(--accent);">🎲</div>
+          <span class="pill">20 سؤال</span>
+        </div>
+        <div class="quick-title">اختبار عشوائي سريع</div>
+        <div class="quick-desc">20 سؤالاً عشوائياً مع خلط الخيارات وتصحيح فوري مع الشرح المباشر.</div>
+      </div>
+
+      <div class="quick-card" onclick="startMistakesMode()">
+        <div class="quick-top">
+          <div class="quick-ico" style="background:var(--danger-bg); color:var(--danger);">🎯</div>
+          <span class="pill red" id="pillMistakes">0 خطأ</span>
+        </div>
+        <div class="quick-title">بنك أخطائك</div>
+        <div class="quick-desc">تدرب على الأسئلة التي أخطأت بها فقط، ويختفي السؤال فور حله بشكل صحيح.</div>
+      </div>
+
+      <div class="quick-card" onclick="startBookmarksMode()">
+        <div class="quick-top">
+          <div class="quick-ico" style="background:var(--warning-bg); color:var(--warning);">⭐</div>
+          <span class="pill amber" id="pillSaved">0 محفوظ</span>
+        </div>
+        <div class="quick-title">الأسئلة المحفوظة</div>
+        <div class="quick-desc">راجع الأسئلة الصعبة أو المهمة التي قمت بتمييزها بنجمة أثناء الحل.</div>
+      </div>
+    </div>
+
+    <div class="sec-head">
+      <div class="sec-title">📂 أقسام الفصل السادس حسب الصفحات (37–44)</div>
+      <span style="font-size:0.76rem; color:var(--text-muted); font-weight:700;">الضغط على أي صفحة يبدأ الاختبار بنمط جيميني فوراً</span>
+    </div>
+
+    <div class="models-grid" id="modelsGrid"></div>
+
+    <div class="sec-head">
+      <div class="sec-title">🧠 اختبار حسب الموضوع الاقتصادي</div>
+    </div>
+    <div class="card" style="padding:14px;">
+      <div class="seg-btns" id="topicButtons"></div>
+    </div>
+
+    <div class="sec-head">
+      <div class="sec-title">📊 سجل محاولاتك السابقة</div>
+      <button class="btn btn-outline btn-sm" onclick="resetAllData()" style="color:var(--danger); border-color:rgba(244,63,94,0.35);">🗑️ تصفير التقدم</button>
+    </div>
+    <div class="card">
+      <div id="historyList" class="hist-list"></div>
+    </div>
+
+  </section>
+
+  <!-- ==================== GEMINI QUIZ VIEW ==================== -->
+  <section id="view-quiz" class="view">
+
+    <div class="gq-topbar">
+      <div class="gq-score-pills">
+        <span class="pill" id="qzModelBadge">نموذج</span>
+        <span class="live-pill ok" id="qzLiveOk">✓ 0</span>
+        <span class="live-pill err" id="qzLiveErr">✕ 0</span>
+        <span class="live-pill" id="qzStreakBadge" style="display:none; color:var(--warning);">🔥 0</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:7px;">
+        <div class="timer-box" id="qzTimerBox" style="display:none;">⏱️ <span id="qzTimer">00:00</span></div>
+        <button class="icon-btn" onclick="openQMap()">🗺️ الخريطة</button>
+        <button class="icon-btn" onclick="confirmExitQuiz()" style="color:var(--danger);">✕ خروج</button>
+      </div>
+    </div>
+
+    <div class="gq-progress-wrap">
+      <div class="gq-progress-track"><div class="gq-progress-fill" id="qzProgress" style="width:0%"></div></div>
+      <div class="gq-progress-num" id="qzCounter">1 / 20</div>
+    </div>
+
+    <div class="gq-card">
+      <div class="gq-card-head">
+        <div class="gq-meta-tag" id="qzSubInfo"></div>
+        <div class="gq-tools">
+          <button class="tool-chip" id="btnFlag" onclick="toggleFlag()">🚩 مراجعة</button>
+          <button class="tool-chip" id="btnBookmark" onclick="toggleBookmark()">☆ حفظ</button>
+        </div>
+      </div>
+
+      <div class="gq-question-text" id="qzText"></div>
+
+      <!-- Gemini Option Cards with Inline Feedback -->
+      <div class="gq-options" id="qzOptions"></div>
+
+      <!-- Gemini Hint Dropdown -->
+      <div class="gq-hint-area" id="qzHintArea">
+        <button class="gq-hint-btn" id="btnHint" onclick="toggleHint()">
+          <span>💡</span> <span id="hintBtnTxt">عرض تلميح</span>
+        </button>
+        <div class="gq-hint-box" id="qzHintBox"></div>
+      </div>
+
+      <div class="gq-footer">
+        <button class="btn btn-outline" id="btnPrev" onclick="prevQ()">→ السابق</button>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-primary" id="btnNext" onclick="nextQ()">التالي ←</button>
+          <button class="btn btn-gemini" id="btnFinish" onclick="requestFinishQuiz()" style="display:none;">✦ عرض النتيجة النهائية</button>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; font-size:0.75rem; color:var(--text-muted);" class="no-print">
+      اختصارات سريعة: الأرقام <b>1-4</b> لاختيار الإجابة • <b>H</b> لعرض التلميح • <b>الأسهم</b> للتنقل • زر <b>✕</b> لشطب خيار مستبعد
+    </div>
+
+  </section>
+
+  <!-- ==================== RESULTS VIEW ==================== -->
+  <section id="view-result" class="view">
+    <div class="card result-hero">
+      <div class="ring-wrap">
+        <svg viewBox="0 0 140 140">
+          <circle class="ring-bg" cx="70" cy="70" r="58"></circle>
+          <circle class="ring-val" id="resRing" cx="70" cy="70" r="58" stroke-dasharray="364.42" stroke-dashoffset="364.42"></circle>
+        </svg>
+        <div class="ring-text">
+          <div class="ring-pct" id="resPct">0%</div>
+          <div class="ring-grade" id="resGrade">—</div>
+        </div>
+      </div>
+
+      <h2 id="resTitle" style="font-size:1.28rem; font-weight:900; margin-bottom:4px;">نتيجة الاختبار</h2>
+      <p id="resSub" style="font-size:0.86rem; color:var(--text-muted); margin-bottom:16px;"></p>
+
+      <div class="stats-grid" style="max-width:620px; margin:0 auto 18px;">
+        <div class="stat-box">
+          <div class="stat-val green" id="resCorrect">0</div>
+          <div class="stat-lbl">إجابة صحيحة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val red" id="resWrong">0</div>
+          <div class="stat-lbl">إجابة خاطئة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val amber" id="resSkip">0</div>
+          <div class="stat-lbl">غير مُجابة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="resTime">00:00</div>
+          <div class="stat-lbl">الوقت المستغرق</div>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:center; gap:8px; flex-wrap:wrap;" class="no-print">
+        <button class="btn btn-gemini" onclick="retrySameQuiz()">🔄 إعادة الاختبار</button>
+        <button class="btn btn-danger" id="btnRetryWrong" onclick="retryWrongOnly()">🎯 إعادة الأخطاء فقط</button>
+        <button class="btn btn-outline" onclick="window.print()">🖨️ طباعة</button>
+        <button class="btn btn-outline" onclick="showView('home')">🏠 الرئيسية</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title" style="margin-bottom:12px;">📈 تحليل الأداء حسب الموضوع</div>
+      <div id="resTopics"></div>
+    </div>
+
+    <div class="card">
+      <div class="sec-head" style="margin-top:0;">
+        <div class="sec-title">🔍 مراجعة الأسئلة والشرح التفصيلي</div>
+      </div>
+      <div class="filter-tabs no-print" id="resFilters">
+        <button class="ftab active" onclick="filterResults('all', this)">الكل</button>
+        <button class="ftab" onclick="filterResults('wrong', this)">❌ الخاطئة فقط</button>
+        <button class="ftab" onclick="filterResults('correct', this)">✅ الصحيحة فقط</button>
+        <button class="ftab" onclick="filterResults('skip', this)">⚠️ غير المجابة</button>
+        <button class="ftab" onclick="filterResults('flagged', this)">🚩 المحددة للمراجعة</button>
+      </div>
+      <div id="resReviewList"></div>
+    </div>
+  </section>
+
+  <!-- ==================== STUDY BANK VIEW ==================== -->
+  <section id="view-study" class="view">
+    <div class="sec-head" style="margin-top:0;">
+      <div class="sec-title">📚 بنك الأسئلة الكامل (114 سؤال مع الحل والشرح)</div>
+      <div style="display:flex; gap:6px;" class="no-print">
+        <button class="btn btn-outline btn-sm" id="btnToggleStudyAns" onclick="toggleStudyAnswers()">👁️ إخفاء الإجابات</button>
+        <button class="btn btn-outline btn-sm" onclick="window.print()">🖨️ طباعة</button>
+        <button class="btn btn-primary btn-sm" onclick="showView('home')">🏠 الرئيسية</button>
+      </div>
+    </div>
+
+    <div class="search-bar no-print">
+      <input type="text" id="studySearch" class="input-field" placeholder="🔎 ابحث بأي كلمة (الحد الأعلى، السوق السوداء، البطالة، الضريبة، الأنسولين...)" oninput="renderStudyBank()">
+      <select id="studyModelFilter" class="input-field" onchange="renderStudyBank()">
+        <option value="all">جميع النماذج (114 سؤال)</option>
+      </select>
+      <select id="studyTopicFilter" class="input-field" onchange="renderStudyBank()">
+        <option value="all">جميع المواضيع</option>
+      </select>
+    </div>
+
+    <div id="studyCountInfo" style="font-size:0.82rem; color:var(--text-muted); font-weight:700; margin-bottom:10px;"></div>
+    <div id="studyList"></div>
+  </section>
+
+</div>
+
+<!-- ==================== SETUP MODAL ==================== -->
+<div class="modal-backdrop" id="setupModal">
+  <div class="modal-box">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+      <h3 style="font-size:1.06rem; font-weight:900;">⚙️ تخصيص الاختبار</h3>
+      <button class="icon-btn" onclick="closeModal('setupModal')">✕</button>
+    </div>
+
+    <div class="opt-group">
+      <span class="opt-label">مصدر الأسئلة:</span>
+      <select id="setSource" class="input-field" style="width:100%;">
+        <option value="all">الكل — جميع النماذج (114 سؤال)</option>
+      </select>
+    </div>
+
+    <div class="opt-group">
+      <span class="opt-label">نمط التصحيح:</span>
+      <div class="seg-btns">
+        <button class="seg-btn active" id="modeGeminiBtn" onclick="selectSetupMode('gemini')">✦ نمط جيميني (تصحيح وشرح فوري)</button>
+        <button class="seg-btn" id="modeExamBtn" onclick="selectSetupMode('exam')">📝 امتحان صامت (النتيجة بالنهاية)</button>
+      </div>
+    </div>
+
+    <div class="opt-group">
+      <span class="opt-label">عدد الأسئلة:</span>
+      <div class="seg-btns" id="countBtns">
+        <button class="seg-btn" data-c="10" onclick="selectSetupCount(10)">10</button>
+        <button class="seg-btn" data-c="20" onclick="selectSetupCount(20)">20</button>
+        <button class="seg-btn" data-c="40" onclick="selectSetupCount(40)">40</button>
+        <button class="seg-btn active" data-c="all" onclick="selectSetupCount('all')">الكل</button>
+      </div>
+    </div>
+
+    <div class="opt-group">
+      <span class="opt-label">المؤقت الزمني (اختياري):</span>
+      <div class="seg-btns" id="timerBtns">
+        <button class="seg-btn active" data-t="0" onclick="selectSetupTimer(0)">بدون وقت</button>
+        <button class="seg-btn" data-t="auto" onclick="selectSetupTimer('auto')">دقيقة/سؤال</button>
+        <button class="seg-btn" data-t="15" onclick="selectSetupTimer(15)">15 دقيقة</button>
+        <button class="seg-btn" data-t="30" onclick="selectSetupTimer(30)">30 دقيقة</button>
+      </div>
+    </div>
+
+    <div class="opt-group" style="margin-bottom:14px;">
+      <div class="toggle-row">
+        <span>🔀 خلط ترتيب الأسئلة عشوائياً</span>
+        <label class="switch"><input type="checkbox" id="chkShuffleQ"><span class="slider"></span></label>
+      </div>
+      <div class="toggle-row">
+        <span>🎲 خلط ترتيب الخيارات (يحافظ على «ليس كل ما سبق» بالآخر)</span>
+        <label class="switch"><input type="checkbox" id="chkShuffleO"><span class="slider"></span></label>
+      </div>
+    </div>
+
+    <button class="btn btn-gemini" style="width:100%; padding:12px;" onclick="launchFromSetup()">✦ ابدأ الاختبار الآن</button>
+  </div>
+</div>
+
+<!-- ==================== QUESTION MAP MODAL ==================== -->
+<div class="modal-backdrop" id="qmapModal">
+  <div class="modal-box">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+      <h3 style="font-size:1.05rem; font-weight:900;">🗺️ خريطة الأسئلة</h3>
+      <button class="icon-btn" onclick="closeModal('qmapModal')">✕</button>
+    </div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; font-size:0.75rem; color:var(--text-muted); margin-bottom:8px;">
+      <span>🟢 صحيح</span>
+      <span>🔴 خطأ</span>
+      <span>🚩 للمراجعة</span>
+      <span>⬜ غير مُجاب</span>
+    </div>
+    <div class="qmap-grid" id="qmapGrid"></div>
+    <div style="margin-top:16px; display:flex; gap:8px; justify-content:flex-end;">
+      <button class="btn btn-outline btn-sm" onclick="closeModal('qmapModal')">إغلاق</button>
+      <button class="btn btn-gemini btn-sm" onclick="closeModal('qmapModal'); requestFinishQuiz();">✦ إنهاء وعرض النتيجة</button>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== CONFIRM SUBMIT MODAL ==================== -->
+<div class="modal-backdrop" id="submitModal">
+  <div class="modal-box" style="max-width:430px;">
+    <h3 style="font-size:1.1rem; font-weight:900; margin-bottom:8px;">📋 إنهاء الاختبار وعرض التقرير</h3>
+    <p id="submitSummary" style="font-size:0.9rem; color:var(--text-muted); line-height:1.7; margin-bottom:16px;"></p>
+    <div style="display:flex; gap:8px; justify-content:flex-end;">
+      <button class="btn btn-outline" onclick="closeModal('submitModal')">متابعة الحل</button>
+      <button class="btn btn-gemini" onclick="closeModal('submitModal'); finishQuiz();">عرض النتيجة ✦</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const QUESTIONS = [{"id": 1, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 1, "topic": "المقدمة وأهداف التدخل الحكومي", "text": "في غياب السلع العامة والتأثيرات الخارجية والاحتكار الطبيعي، وعندما تعمل الأسواق بحرية تامة، فإن تفاعل قوى الطلب والعرض يضمن تحقيق:", "options": ["عدالة التوزيع", "كفاءة استغلال الموارد المتاحة", "استقرار مستويات الدخل", "ليس كل ما سبق"], "correct": 1, "explanation": "عندما تعمل الأسواق بحرية تامة وبلا تدخل حكومي، فإن قوى الطلب والعرض تضمن كفاءة استغلال الموارد المتاحة.", "hint": "الأسواق الحرة التنافسية تتفوق في جانب الكفاءة الاقتصادية، بينما قد تحتاج عدالة التوزيع لتدخل حكومي."}, {"id": 2, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 2, "topic": "المقدمة وأهداف التدخل الحكومي", "text": "من أهم الأهداف الاقتصادية والاجتماعية الأخرى التي لا تقل أهمية عن كفاءة استغلال الموارد:", "options": ["عدالة التوزيع فقط", "استقرار مستويات الأسعار والدخول فقط", "عدالة التوزيع واستقرار مستويات الأسعار والدخول", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يذكر أن من أهم الأهداف الأخرى هدفين معاً: عدالة التوزيع، واستقرار مستويات الأسعار والدخول.", "hint": "انتبه لكلمة «فقط» في الخيارات الأولى؛ الفصل يذكر هدفين معاً إلى جانب الكفاءة."}, {"id": 3, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 3, "topic": "المقدمة وأهداف التدخل الحكومي", "text": "يستخدم هذا الفصل ما تعلمناه في الفصول السابقة عن ... لتحليل آثار السياسات الحكومية:", "options": ["نموذج الطلب والعرض والمرونات", "نظرية الإنتاج فقط", "نظرية المستهلك فقط", "ليس كل ما سبق"], "correct": 0, "explanation": "الفصل يوظف ما تعلمناه عن نموذج الطلب والعرض والمرونات في تحليل السياسات التي تتبناها الحكومات.", "hint": "ما الأدوات الأساسية التي درسناها في الفصول السابقة ونستخدمها الآن لتحليل التسعير والضرائب؟"}, {"id": 4, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 4, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "الحد الأعلى للسعر (Price Ceiling) هو قانون يلزم المتعاملين في سوق سلعة معينة بـ:", "options": ["عدم الشراء بأقل من سعر معين", "عدم زيادة السعر عن المستوى المنصوص عليه في القانون", "دفع مبلغ عن كل وحدة مباعة", "ليس كل ما سبق"], "correct": 1, "explanation": "تشريع الحد الأعلى للسعر يلزم المتعاملين بعدم زيادة السعر عن المستوى المنصوص عليه في القانون.", "hint": "كلمة «أعلى» (Ceiling = سقف) تعني سقفاً لا يجوز للسعر أن يتجاوزه صعوداً."}, {"id": 5, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 5, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "الترجمة الإنجليزية لمصطلح «الحد الأعلى للسعر» هي:", "options": ["Price Floor", "Excise Tax", "Price Ceiling", "Per Unit Tax"], "correct": 2, "explanation": "Price Ceiling هو الحد الأعلى للسعر، أما Price Floor فهو الحد الأدنى.", "hint": "Ceiling تعني سقفاً (حد أعلى)، بينما Floor تعني أرضية (حد أدنى)."}, {"id": 6, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 6, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "تلجأ الحكومات في فترات ... إلى إصدار تشريعات للحد من ارتفاع أسعار السلع الأساسية:", "options": ["الرخاء", "الحرب", "الانتعاش", "ليس كل ما سبق"], "correct": 1, "explanation": "من المألوف أن تصدر الحكومات في فترات الحرب تشريعات للحد من ارتفاع أسعار السلع الأساسية.", "hint": "في أي فترات استثنائية يكثر شح السلع الأساسية فتضطر الحكومات لتسقيف أسعارها؟"}, {"id": 7, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 7, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "تطبق الحكومات سياسة الحد الأعلى للأسعار في ظروف السلم على:", "options": ["المنتجات الغذائية والدوائية فقط", "إيجارات المساكن فقط", "المنتجات الغذائية والدوائية وإيجارات المساكن", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يذكر تطبيقها في ظروف السلم على المنتجات الغذائية والدوائية وعلى إيجارات المساكن.", "hint": "راجع الأمثلة المذكورة في ظروف السلم: هل تقتصر على الغذاء والدواء أم تشمل إيجارات المساكن أيضاً؟"}, {"id": 8, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 8, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "في الشكل (1) كمية التوازن في سوق المساكن قبل تدخل الحكومة هي:", "options": ["Q1", "Q2", "Q3", "R1"], "correct": 0, "explanation": "كمية التوازن عند تقاطع S وD (النقطة E) هي Q1، وإيجار التوازن R1. أما R1 فهو سعر وليس كمية.", "hint": "نقطة التوازن الأصلية هي E؛ انتبه للفرق بين رمز الكمية (Q) ورمز الإيجار/السعر (R)."}, {"id": 9, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 9, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "في الشكل (1) تم وضع الحد الأعلى للإيجار عند:", "options": ["R1", "R2", "R3", "Q3"], "correct": 1, "explanation": "تعليق الشكل: وضع حد أعلى للإيجار عند R2، وهو أقل من إيجار التوازن R1.", "hint": "الحد الأعلى الفعال للإيجار يُوضع دائماً أدنى من إيجار التوازن R1."}, {"id": 10, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 10, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "وضع حد أعلى للإيجار عند R2 (أقل من إيجار التوازن R1) يتسبب في:", "options": ["فائض قدره (Q2 − Q3)", "عجز قدره (Q2 − Q3)", "عجز قدره (Q1 − Q3)", "ليس كل ما سبق"], "correct": 1, "explanation": "تعليق الشكل (1) ينص على أن وضع الحد عند R2 يتسبب في عجز قدره (Q2 − Q3).", "hint": "السعر الأقل من التوازن يجعل الطلب أكبر من العرض (عجز)، والفرق بين الكمية المطلوبة Q2 والمعروضة Q3."}, {"id": 11, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 11, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "في الشكل (1) عند الحد الأعلى R2 تكون الكمية المعروضة من المساكن:", "options": ["Q1", "Q2", "Q3", "صفر"], "correct": 2, "explanation": "عند R2 تنخفض الكمية المعروضة إلى Q3 (النقطة B على منحنى العرض).", "hint": "عند انخفاض الإيجار إلى R2، يقلّص الملاك عدد المساكن المعروضة إلى أدنى كمية على الشكل."}, {"id": 12, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 12, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "في الشكل (1) عند الحد الأعلى R2 تكون الكمية المطلوبة من المساكن:", "options": ["Q1", "Q2", "Q3", "صفر"], "correct": 1, "explanation": "عند R2 ترتفع الكمية المطلوبة إلى Q2 على منحنى الطلب، والفرق بينها وبين Q3 هو العجز.", "hint": "عند انخفاض الإيجار إلى R2، يزداد إقبال المستأجرين لتصل الكمية المطلوبة إلى أقصى كمية على محور الكمية."}, {"id": 13, "modelId": "p37", "modelName": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "page": 37, "qNum": 13, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "أقصى سعر يقبل المستأجرون بدفعه في السوق السوداء في الشكل (1) هو:", "options": ["R1", "R2", "R3", "ليس كل ما سبق"], "correct": 2, "explanation": "تعليق الشكل: الإيجار في السوق السوداء قد يصل إلى R3، وهو أقصى سعر يقبل المستأجرون بدفعه.", "hint": "ابحث على منحنى الطلب مقابل الكمية المعروضة Q3 لمعرفة أقصى إيجار مستعد المستأجرون لدفعه."}, {"id": 14, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 1, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "تضع الحكومة حداً أعلى للإيجار بهدف:", "options": ["تخفيف أعباء المعيشة على المستأجرين", "زيادة أرباح الملاك", "زيادة عدد المساكن المعروضة", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يذكر أن الحكومة تضع الحد الأعلى للإيجار بهدف تخفيف أعباء المعيشة على المستأجرين.", "hint": "الهدف المعلن من تسقيف الإيجارات هو مساعدة الطرف المشتري (المستأجر) أم البائع (المالك)؟"}, {"id": 15, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 2, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "إذا كان الحد الأعلى للإيجار الذي ينص عليه القانون أعلى من إيجار توازن السوق فإن تأثيره:", "options": ["عجز", "فائض", "لا تأثير له", "ليس كل ما سبق"], "correct": 2, "explanation": "الحد الأعلى المعلن لن يكون له أي تأثير، لأن إيجار التوازن في هذه الحالة لا يتعارض مع التشريع.", "hint": "إذا كان القانون يمنع السعر من تجاوز 100 مثلاً بينما سعر السوق أصلاً 80، فهل سيتغير شيء؟"}, {"id": 16, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 3, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "عند وضع حد أعلى للإيجار أقل من إيجار التوازن فإن عدد المساكن المطلوبة ... وعدد المساكن المعروضة ...:", "options": ["يزيد / ينخفض", "ينخفض / يزيد", "يزيد / يزيد", "ينخفض / ينخفض"], "correct": 0, "explanation": "إذا كان الحد أقل من إيجار التوازن (R2) يزيد عدد المساكن المطلوبة إلى (Q_D) وينخفض المعروضة إلى (Q_S)، فيعاني السوق من عجز.", "hint": "تذكر قانون الطلب والعرض عند انخفاض السعر: يزداد إقبال المشترين ويقل حماس البائعين."}, {"id": 17, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 4, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "بحث الأسر عن المساكن الخالية دون جدوى (جهد ووقت ومال) يمثل:", "options": ["ربحاً للمجتمع", "هدراً للموارد وتكلفة حقيقية يتحملها المجتمع", "فائضاً في السوق", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يصف البحث بأنه هدر للموارد وتكلفة حقيقية يتحملها المجتمع.", "hint": "الوقت والجهد والمال الضائع في البحث عن مساكن غير متوفرة يمثل خسارة اقتصادية للمجتمع."}, {"id": 18, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 5, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "السوق السوداء هي:", "options": ["سوق للتعامل في الخفاء بطريقة مخالفة للقانون", "سوق تنافسي تام", "سوق تحتكره الحكومة", "ليس كل ما سبق"], "correct": 0, "explanation": "تعريف الملف: السوق السوداء هي سوق للتعامل في الخفاء بطريقة مخالفة للقانون.", "hint": "السوق السوداء تنشأ هرباً من التسعيرة القانونية، فكيف تكون طبيعة التعامل فيها؟"}, {"id": 19, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 6, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "في الشكل (1) مجموع إنفاق المستأجرين على Q3 من المساكن في السوق السوداء تمثله المساحة:", "options": ["OR3AQ3", "R2R3AB", "OR2BQ3", "ليس كل ما سبق"], "correct": 0, "explanation": "إنفاق المستأجرين على Q3 عند أقصى إيجار R3 تمثله المساحة OR3AQ3.", "hint": "الإنفاق الكلي = السعر في السوق السوداء (R3) × الكمية المعروضة (Q3)؛ أي مستطيل يبدأ من نقطة الأصل O؟"}, {"id": 20, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 7, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "في الشكل (1) مجموع المبالغ التي حصل عليها ملاك المساكن بطريقة غير مشروعة تمثله المساحة:", "options": ["OR3AQ3", "R2R3AB", "OR1EQ1", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف ينص على أن المبالغ التي حصل عليها الملاك بطريقة غير مشروعة تمثلها المساحة R2R3AB.", "hint": "الأرباح غير المشروعة هي الفرق بين سعر السوق السوداء R3 والسعر القانوني R2 مضروباً في الكمية Q3."}, {"id": 21, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 8, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "من الآثار المتوقعة لتحديد الحد الأعلى لسعر سلعة في سوق تنافسي، ما عدا:", "options": ["حدوث نقص أو عجز في السلعة", "هدر الموارد في البحث دون جدوى", "ظهور السوق السوداء", "ظهور فائض في السلعة"], "correct": 3, "explanation": "الآثار الثلاثة في الملف: نقص أو عجز، وهدر الموارد في البحث، وسوق سوداء بأسعار أعلى. الفائض ليس منها.", "hint": "الحد الأعلى يخلق عجزاً (نقصاً) لا فائضاً؛ انتبه لكلمة «ما عدا» في السؤال."}, {"id": 22, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 9, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "في السوق السوداء تباع السلعة بأسعار:", "options": ["أقل من سعر التوازن الأصلي", "قد تفوق سعر التوازن الأصلي", "تساوي الحد الأعلى القانوني دائماً", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول إن السلعة تباع في السوق السوداء بأسعار قد تفوق سعر التوازن الأصلي (حتى R3).", "hint": "بسبب شدة العجز وتنافس المستأجرين، كيف تقارن أسعار السوق السوداء بسعر التوازن الأصلي R1؟"}, {"id": 23, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 10, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "تستطيع السلطات الحكومية توزيع الوحدات السكنية المتاحة (Q3) على المتنافسين بناءً على اعتبارات اجتماعية مثل:", "options": ["عدد أفراد الأسرة", "أعمار الأبناء", "مكان العمل", "كل ما سبق"], "correct": 3, "explanation": "الملف يذكر الاعتبارات الثلاثة معاً: عدد أفراد الأسرة وأعمار الأبناء ومكان العمل.", "hint": "اقرأ جميع الاعتبارات الاجتماعية الثلاثة المذكورة لتوزيع المساكن المتاحة."}, {"id": 24, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 11, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "بالنسبة للسلع الأخرى قد يتم التوزيع باستخدام:", "options": ["بطاقات تحدد الكميات المسموح بشرائها (بطاقات التموين)", "المزاد العلني", "رفع الأسعار", "ليس كل ما سبق"], "correct": 0, "explanation": "يتم التوزيع باستخدام بطاقات تحدد الكميات المسموح بشرائها وتفي باحتياجات الأسرة، كما يجري أثناء الحرب.", "hint": "كيف توزع الحكومات السلع الأساسية المقننة على الأسر خصوصاً في أوقات الحروب؟"}, {"id": 25, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 12, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "تخضع كيفية توزيع بطاقات التموين لاعتبارات معينة مثل:", "options": ["العمر", "الجنس", "عدد أفراد العائلة", "كل ما سبق"], "correct": 3, "explanation": "الملف يذكر العمر والجنس وعدد أفراد العائلة وغيرها، فكلها صحيحة.", "hint": "تأكد مما إذا كانت البطاقة التموينية تراعي عاملاً واحداً أم جميع العوامل المذكورة معاً."}, {"id": 26, "modelId": "p38", "modelName": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "page": 38, "qNum": 13, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "يستطيع الاقتصادي أن يقوّم مدى فعالية سياسة تحديد الأسعار عن طريق مقارنة:", "options": ["النتائج المترتبة عليها بالأهداف التي ترمي الحكومة إلى تحقيقها", "الأسعار قبل التدخل وبعده فقط", "أرباح البائعين", "ليس كل ما سبق"], "correct": 0, "explanation": "تقويم الفعالية يتم بمقارنة النتائج المترتبة على السياسة بالأهداف التي ترمي الحكومة إلى تحقيقها.", "hint": "كيف يُحكم على نجاح أو فشل أي سياسة اقتصادية؟ بمقارنة ما تحقق فعلياً بما كان مطلوباً تحقيقه."}, {"id": 27, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 1, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "إذا كان الهدف الرئيسي هو تحقيق التوزيع العادل للسلع النادرة، فمن المحتمل أن تؤدي إجراءات تحديد الأسعار مع وجود السوق السوداء إلى:", "options": ["أفضل النتائج", "أسوأ النتائج", "عدم تغير النتائج", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف ينص على أن تحديد الأسعار مع وجود السوق السوداء قد يؤدي إلى أسوأ النتائج إذا كان الهدف التوزيع العادل للسلع النادرة.", "hint": "وجود السوق السوداء يحرم أصحاب الدخل المحدود ويمنح السلعة لمن يدفع أكثر، فكيف يؤثر ذلك على العدالة؟"}, {"id": 28, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 2, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "إذا كان الهدف تقييد إنتاج سلعة معينة لتخصيص موارد أكثر لإنتاج سلع أكثر ضرورة (كالحد من الإنتاج السلعي وقت الحرب) فإن سياسة الحد الأعلى للأسعار ستكون:", "options": ["فعالة", "فاشلة", "عديمة التأثير", "ليس كل ما سبق"], "correct": 0, "explanation": "في هذه الحالة تكون السياسة فعالة لأنها تخفض الكميات المنتجة من السلعة، فتتحول الموارد إلى الإنتاج الحربي.", "hint": "تسقيف السعر يقلل الكمية المنتجة من السلعة المدنية، وهو بالضبط ما تريده الحكومة لتحويل الموارد للإنتاج الحربي."}, {"id": 29, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 3, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "إذا كان الهدف مجرد تخفيض أسعار بعض السلع بدعوى حماية المستهلكين، فإن نجاح السياسة يتوقف على:", "options": ["نسبة الكميات المباعة بالسعر الحكومي من مجموع الكميات المستهلكة", "حجم الإنتاج فقط", "عدد البائعين", "ليس كل ما سبق"], "correct": 0, "explanation": "نجاح السياسة في هذه الحالة يتوقف على نسبة الكميات المباعة بالسعر الحكومي من مجموع الكميات المستهلكة من السلعة.", "hint": "المعيار هو مدى التزام السوق بالسعر الرسمي مقارنة بما يتسرب للسوق السوداء."}, {"id": 30, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 4, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "كلما قلت نسبة الكميات المباعة بالسعر الحكومي وزادت نسبة ما يباع بأسعار السوق السوداء كان ذلك دليلاً على:", "options": ["نجاح السياسة", "فشل السياسة في تحقيق أهدافها", "استقرار السوق", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول إن قلة النسبة المباعة بالسعر الحكومي وزيادة ما يباع بأسعار السوق السوداء دليل على فشل السياسة في تحقيق أهدافها.", "hint": "تسرب أغلب السلع للسوق السوداء يعني أن السعر الرسمي بقي حبراً على ورق."}, {"id": 31, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 5, "topic": "الحد الأعلى للأسعار والسوق السوداء", "text": "يتوقف نجاح تطبيق الحد الأعلى للسعر على قدرة الحكومة على:", "options": ["ضمان التزام أفراد المجتمع بالحد الأعلى (مراقبة وتنفيذ الأحكام على المخالفين)", "رفع الأسعار", "زيادة الاستيراد فقط", "ليس كل ما سبق"], "correct": 0, "explanation": "النجاح يتوقف على قدرة الحكومة على ضمان التزام المجتمع بتطبيق الحد الأعلى، بما في ذلك المراقبة وتنفيذ الأحكام على المخالفين.", "hint": "التشريع وحده لا يكفي دون أداة تنفيذية تضمن التزام الجميع به."}, {"id": 32, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 6, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "الترجمة الإنجليزية لمصطلح «الحد الأدنى للأسعار» هي:", "options": ["Price Ceiling", "Price Floor", "Excise Tax", "Supply Price"], "correct": 1, "explanation": "الحد الأدنى للأسعار هو Price Floor، أما Price Ceiling فهو الحد الأعلى.", "hint": "Floor تعني أرضية (حد أدنى لا يُنزل تحته)."}, {"id": 33, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 7, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "تصدر الحكومات قوانين الحد الأدنى للأسعار بهدف خدمة مصالح:", "options": ["المستهلكين", "المنتجين أو البائعين", "الحكومة فقط", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يذكر أن قوانين الحد الأدنى للأسعار تهدف إلى خدمة مصالح المنتجين أو البائعين.", "hint": "الحد الأعلى يحمي المستهلكين، أما الحد الأدنى فيرفع السعر لحماية الطرف الآخر في السوق."}, {"id": 34, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 8, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "قوانين الحد الأدنى للأسعار لا تجيز شراء السلعة:", "options": ["بأكثر من السعر الذي يحدده القانون", "بأقل من السعر الذي يحدده القانون", "بسعر التوازن", "ليس كل ما سبق"], "correct": 1, "explanation": "هذه القوانين لا تجيز شراء السلعة بأقل من السعر الذي يحدده القانون.", "hint": "القانون يضع أرضية للسعر، فهل يمنع الشراء بأعلى منها أم بأقل منها؟"}, {"id": 35, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 9, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "مثال على الحد الأدنى للأسعار الشائع تطبيقه في كثير من الدول المتقدمة:", "options": ["قانون الحد الأدنى للأجور", "بطاقات التموين", "تسعيرة إيجارات المساكن", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يأخذ قانون الحد الأدنى للأجور مثالاً لهذه السياسة، وهو شائع في الدول المتقدمة.", "hint": "ما أشهر سوق يطبّق فيه «الحد الأدنى» لحماية أصحاب الدخل المحدود من العمال؟"}, {"id": 36, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 10, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "في الشكل (2) أجر التوازن وعدد العمال عند التوازن هما:", "options": ["(W1, L1)", "(W2, Ls)", "(W3, Ld)", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يوضح أن (W1) هو أجر التوازن و(L1) عدد العمال عند التوازن.", "hint": "في الشكل (2)، لاحظ رموز التوازن الأصلي قبل تدخل الحكومة: الأجر W1 والعمالة L1."}, {"id": 37, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 11, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "تتدخل الحكومة بتشريع حد أدنى للأجر عندما يكون أجر التوازن:", "options": ["كافياً لضمان حياة كريمة", "غير كاف لضمان حياة كريمة للعمال", "مرتفعاً جداً", "ليس كل ما سبق"], "correct": 1, "explanation": "إذا كان أجر التوازن غير كاف لضمان حياة كريمة، تتدخل الحكومة بهدف زيادة الأجر وتحسين الأحوال المعيشية للعمال.", "hint": "ما الدافع الاجتماعي الذي يجعل الحكومة تفرض حداً أدنى للأجور؟"}, {"id": 38, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 12, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "الحد الأدنى للأجر الذي تشرّعه الحكومة يكون بطبيعة الحال:", "options": ["أقل من أجر التوازن", "يساوي أجر التوازن", "أعلى من أجر التوازن", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يقول إن الحد الأدنى للأجر يزيد بطبيعة الحال عن مستوى أجر التوازن (W2 أعلى من W1).", "hint": "لكي يكون الحد الأدنى للأجر مؤثراً ويرفع دخل العمال، يجب أن يُوضع فوق أجر التوازن أم تحته؟"}, {"id": 39, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 13, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "وضع حد أدنى لأجور العمال غير المهرة عند W2 (الشكل 2) يتسبب في:", "options": ["عجز في العمالة", "بطالة قدرها (Ls − Ld)", "بطالة قدرها (L1 − Ld)", "ليس كل ما سبق"], "correct": 1, "explanation": "تعليق الشكل (2): وضع حد أدنى لأجور العمال غير المهرة يتسبب في ظهور بطالة قدرها (Ls − Ld).", "hint": "عند رفع الأجر فوق التوازن يصبح المعروض من العمل (Ls) أكبر من المطلوب (Ld)، والفرق بينهما هو البطالة."}, {"id": 40, "modelId": "p39", "modelName": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "page": 39, "qNum": 14, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "بعد تشريع الحد الأدنى للأجر يصبح لزاماً على أصحاب الأعمال التعاقد مع العمال غير المهرة بأجر:", "options": ["لا يقل عن W2", "لا يزيد عن W2", "يساوي W3", "ليس كل ما سبق"], "correct": 0, "explanation": "يلزم أصحاب الأعمال التعاقد مع العمال غير المهرة بأجر لا يقل عن الحد الأدنى (W2) المنصوص عليه في القانون.", "hint": "القانون يحدد حداً أدنى للأجر عند W2، فلا يجوز لصاحب العمل دفع أقل منه."}, {"id": 41, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 1, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "ارتفاع الأجر إلى W2 يشجع المزيد من العمال غير المهرة على المشاركة في القوى العاملة، مما يؤدي إلى زيادة:", "options": ["العدد المطلوب من العمال", "العدد المعروض من العمال (Ls)", "أجر التوازن", "ليس كل ما سبق"], "correct": 1, "explanation": "ارتفاع الأجر إلى W2 يشجع المزيد من العمال غير المهرة على المشاركة، فيزيد العدد المعروض على طول منحنى العرض إلى (Ls).", "hint": "ارتفاع الأجر يجذب مزيداً من الباحثين عن عمل؛ هل هم يمثلون جانب العرض (Ls) أم الطلب (Ld)؟"}, {"id": 42, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 2, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "ارتفاع الأجر يشجع أصحاب الأعمال على استئجار العمال الأكثر مهارة وخفض الأعداد المطلوبة من العمال غير المهرة إلى:", "options": ["Ls", "Ld", "L1", "ليس كل ما سبق"], "correct": 1, "explanation": "نتيجة ارتفاع أجورهم النسبية ينخفض الطلب على العمال غير المهرة إلى (Ld).", "hint": "أصحاب الأعمال يمثلون جانب الطلب على العمل؛ ماذا يرمز للكمية المطلوبة من العمال عند W2؟"}, {"id": 43, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 3, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "الفرق (Ls − Ld) في سوق العمال غير المهرة يمثل:", "options": ["عجزاً في العمالة", "فائضاً في العمالة غير المهرة (بطالة)", "توازناً", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يصف الفرق (Ls − Ld) بأنه بطالة أو فائض من العمالة غير الماهرة.", "hint": "عندما يفوق عدد الباحثين عن عمل (Ls) عدد الوظائف المتاحة (Ld)، ماذا نسمي هذا الفائض؟"}, {"id": 44, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 4, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "الفرص الشاغرة للعمل محدودة بطلب أصحاب الأعمال، وهو:", "options": ["Ls", "L1", "Ld", "ليس كل ما سبق"], "correct": 2, "explanation": "الفرص الشاغرة محدودة بطلب أصحاب الأعمال (Ld).", "hint": "التوظيف الفعلي يتحدد بالكمية التي يرغب أصحاب الأعمال بتوظيفها فقط."}, {"id": 45, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 5, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "بحث العاطلين عن فرص عمل دون جدوى يمثل:", "options": ["تكلفة حقيقية على المجتمع وهدراً لموارده", "ربحاً للمجتمع", "توازناً في سوق العمل", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف ينص على أن أنشطة البحث عن العمل في هذه الظروف تنطوي على تكلفة حقيقية للمجتمع وهدر لموارده.", "hint": "الوقت والجهد المبذول من العاطلين للبحث عن وظائف غير موجودة يماثل بحث الأسر عن مساكن خالية."}, {"id": 46, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 6, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "تدفع حالة البطالة بعض العاطلين إلى تجنب القانون وعرض خدماتهم في السوق السوداء بأجر:", "options": ["يزيد على الحد الأدنى القانوني", "يقل عن الحد الأدنى القانوني", "يساوي الحد الأدنى القانوني", "ليس كل ما سبق"], "correct": 1, "explanation": "بعض العاطلين يعرضون خدماتهم في السوق السوداء بأجر يقل عن الحد الأدنى القانوني.", "hint": "العاطل المضطر للعمل سراً يقبل بأجر أقل أم أعلى من الحد القانوني؟"}, {"id": 47, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 7, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "كلما ضعفت الرقابة الحكومية على أسواق العمل قد يصل الأجر الفعلي في السوق السوداء إلى:", "options": ["W2", "W1", "W3", "ليس كل ما سبق"], "correct": 2, "explanation": "كلما ضعفت الرقابة وقبل العمال العاطلون بأجور أقل قد يصل الأجر إلى (W3)، وهو سعر العرض.", "hint": "في الشكل (2)، أي رمز يمثل أدنى أجر (سعر العرض) عند كمية العمل Ld؟"}, {"id": 48, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 8, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "أدنى أجر يقبل به العمال لعرض خدماتهم يسمى:", "options": ["سعر الطلب", "سعر العرض (Supply Price)", "سعر التوازن", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يعرّف سعر العرض (Supply Price) بأنه أدنى أجر يقبل به العمال لعرض خدماتهم.", "hint": "العمال هم «عارضو» خدمة العمل، فأدنى أجر يقبلون به يُسمى سعر...؟"}, {"id": 49, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 9, "topic": "الحد الأدنى للأسعار والأجور والبطالة", "text": "من الآثار المتوقعة لتحديد الحد الأدنى للأجور (أو لأي أسعار أخرى) في سوق تنافسي، ما عدا:", "options": ["ظهور الفائض من السلعة موضع التسعير الحكومي", "هدر الموارد في البحث عن العمل دون جدوى", "ظهور سوق سوداء يقبل فيها البائعون بأسعار أقل من سعر التوازن", "ظهور عجز في السلعة موضع التسعير الحكومي"], "correct": 3, "explanation": "الآثار الثلاثة في الملف: ظهور الفائض، وهدر الموارد في البحث، وسوق سوداء بأسعار أقل من التوازن. العجز هو أثر الحد الأعلى وليس الأدنى.", "hint": "انتبه لكلمة «ما عدا»: الحد الأدنى يولد فائضاً (بطالة)، بينما العجز يظهر مع الحد الأعلى."}, {"id": 50, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 10, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "تعتمد حكومات معظم الدول في تمويل نفقاتها على:", "options": ["الضرائب المباشرة على الدخل والثروة فقط", "الضرائب غير المباشرة على المبيعات والإنتاج فقط", "الضرائب المباشرة وغير المباشرة", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يذكر أن معظم الحكومات تعتمد على الضرائب المباشرة على الدخل والثروة، والضرائب غير المباشرة على المبيعات والإنتاج.", "hint": "فكر في نوعي الضرائب اللذين تعتمد عليهما الدول: المباشرة وغير المباشرة."}, {"id": 51, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 11, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "يقتصر نقاش الضرائب في هذا الفصل (مع التبسيط) على:", "options": ["ضريبة الإنتاج على الوحدة (Excise Tax)", "الضريبة على قيمة الإنتاج", "ضريبة الدخل", "ليس كل ما سبق"], "correct": 0, "explanation": "النقاش يقتصر على الضريبة على الوحدة من الإنتاج (Excise Tax) مع استبعاد الضريبة على قيمة الإنتاج.", "hint": "الفصل يركز على الضريبة المفروضة بمبلغ ثابت على كل وحدة منتجة ومباعة."}, {"id": 52, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 12, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "يستبعد النقاش في هذا الجزء:", "options": ["الضريبة على الوحدة من الإنتاج", "الضريبة على قيمة الإنتاج", "الضريبة على المبيعات", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يستبعد صراحة الضريبة على قيمة الإنتاج ويكتفي بالضريبة على الوحدة.", "hint": "ما نوع الضريبة الذي استبعده الكتاب للتبسيط في هذا الفصل؟"}, {"id": 53, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 13, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "المصطلح الإنجليزي لضريبة الإنتاج على الوحدة هو:", "options": ["Price Ceiling", "Excise Tax (Per Unit Tax)", "Supply Price", "Price Floor"], "correct": 1, "explanation": "ضريبة الإنتاج على الوحدة تسمى Excise Tax وهي Per Unit Tax.", "hint": "ابحث عن المصطلح الذي يعني «ضريبة الإنتاج / ضريبة على الوحدة»."}, {"id": 54, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 14, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "ضريبة الإنتاج على الوحدة (Per Unit Tax) هي:", "options": ["نسبة مئوية من إيراد البائع", "مبلغ تأخذه الحكومة من المنتج أو البائع مقابل كل وحدة مباعة من السلعة أو الخدمة", "ضريبة على الدخل", "ليس كل ما سبق"], "correct": 1, "explanation": "تعريف الملف: مقدار من المال تأخذه الحكومة من المنتج أو البائع مقابل كل وحدة مباعة من السلعة أو الخدمة.", "hint": "كلمة «Per Unit» تعني مبلغاً محدداً عن كل وحدة مباعة وليست نسبة مئوية من القيمة."}, {"id": 55, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 15, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "تعتبر ضريبة الإنتاج إضافة إلى تكلفة الإنتاج، ومن شأنها أن:", "options": ["تنقل منحنى العرض إلى أعلى", "تنقل منحنى العرض إلى أسفل", "تنقل منحنى الطلب إلى أعلى", "ليس كل ما سبق"], "correct": 0, "explanation": "لأنها إضافة إلى تكلفة الإنتاج، فمن شأنها نقل منحنى العرض إلى أعلى.", "hint": "ارتفاع تكاليف الإنتاج يدفع منحنى العرض للتحرك نحو أي اتجاه (الأعلى أم الأسفل)؟"}, {"id": 56, "modelId": "p40", "modelName": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "page": 40, "qNum": 16, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "ينتقل منحنى العرض (منحنى التكلفة الحدية) إلى أعلى بمسافة رأسية مساوية:", "options": ["لمقدار الضريبة على الوحدة", "لسعر التوازن", "لكمية التوازن", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقول إن منحنى العرض ينتقل إلى أعلى بمسافة رأسية مساوية لمقدار الضريبة للوحدة.", "hint": "ما مقدار المسافة العمودية التي يرتفع بها منحنى العرض بعد فرض ضريبة الوحدة؟"}, {"id": 57, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 1, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في الشكل (3) كان التوازن قبل فرض الضريبة عند:", "options": ["(Q = 50 , P = 100)", "(Q = 35 , P = 107)", "(Q = 35 , P = 97)", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يفترض أن السوق كان في توازن قبل الضريبة عند (Q1 = 50) و(P1 = 100).", "hint": "راجع أرقام نقطة التوازن الابتدائية في الشكل (3) قبل فرض الضريبة."}, {"id": 58, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 2, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "بعد فرض الضريبة في الشكل (3) يرتفع سعر المشتري إلى:", "options": ["97", "100", "107", "ليس كل ما سبق"], "correct": 2, "explanation": "تعليق الشكل: فرض الضريبة يرفع سعر المشتري إلى 107 دنانير بدلاً من 100.", "hint": "السعر قبل الضريبة كان 100 وارتفع للمشتري بمقدار 7 دنانير."}, {"id": 59, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 3, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "بعد فرض الضريبة في الشكل (3) ينخفض سعر البائع إلى:", "options": ["100", "97", "107", "103"], "correct": 1, "explanation": "ينخفض سعر البائع إلى 97 ديناراً بعد الضريبة.", "hint": "السعر قبل الضريبة كان 100 وانخفض صافي البائع بمقدار 3 دنانير."}, {"id": 60, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 4, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "مقدار الضريبة على الوحدة الواحدة في الشكل (3) هو:", "options": ["3 دنانير", "7 دنانير", "10 دنانير", "17 ديناراً"], "correct": 2, "explanation": "الضريبة على الوحدة = سعر المشتري − سعر البائع = 107 − 97 = 10 دنانير، وهو ما يذكره الملف.", "hint": "اطرح صافي سعر البائع (97) من سعر المشتري (107) لتحصل على مقدار الضريبة للوحدة."}, {"id": 61, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 5, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "حصة المشتري في سداد الضريبة عن كل وحدة (الشكل 3):", "options": ["3 دنانير", "7 دنانير", "10 دنانير", "صفر"], "correct": 1, "explanation": "المشتري يدفع 107 بدلاً من 100، فيسهم بمقدار 7 دنانير في سداد الضريبة.", "hint": "قارن ما يدفعه المشتري بعد الضريبة (107) بما كان يدفعه قبلها (100)."}, {"id": 62, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 6, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "حصة البائع في سداد الضريبة عن كل وحدة (الشكل 3):", "options": ["3 دنانير", "7 دنانير", "10 دنانير", "صفر"], "correct": 0, "explanation": "البائع يستلم 97 بدلاً من 100، فيسهم بالباقي وهو 3 دنانير.", "hint": "قارن ما يستلمه البائع بعد الضريبة (97) بما كان يستلمه قبلها (100)."}, {"id": 63, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 7, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "الكمية المتداولة بعد فرض الضريبة في الشكل (3):", "options": ["50", "35", "15", "100"], "correct": 1, "explanation": "في الشكل (3) تنخفض الكمية من 50 إلى 35 وحدة بعد فرض الضريبة.", "hint": "فرض الضريبة يخفض الكمية المتداولة في الشكل (3) من 50 وحدة إلى كم؟"}, {"id": 64, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 8, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "الإيراد الكلي الذي تحصل عليه الحكومة من الضريبة في الشكل (3) (35 × 10):", "options": ["500 دينار", "350 ديناراً", "1000 دينار", "700 دينار"], "correct": 1, "explanation": "تعليق الشكل ينص على أن الحكومة تحصل على إيراد كلي قدره 350 ديناراً (35 وحدة × 10 دنانير).", "hint": "اضرب الكمية المتداولة بعد الضريبة (35) في مقدار الضريبة على الوحدة (10)."}, {"id": 65, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 9, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في الشكل (3) الطرف الذي يتحمل الجزء الأكبر من عبء الضريبة هو:", "options": ["المشتري", "البائع", "كلاهما بالتساوي", "ليس كل ما سبق"], "correct": 0, "explanation": "المشتري يتحمل 7 دنانير من أصل 10، بينما البائع يتحمل 3 فقط.", "hint": "قارن بين حصة المشتري (7 دنانير) وحصة البائع (3 دنانير)."}, {"id": 66, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 10, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في حالة ضريبة الإنتاج أو المبيعات تقع مسؤولية تحصيل وسداد الضريبة على:", "options": ["المشتري", "المنتج أو البائع", "الحكومة", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف ينص على أن مسؤولية تحصيل الضريبة وسدادها تقع على المنتج أو البائع.", "hint": "من الطرف الملزم قانونياً بتحصيل ضريبة الإنتاج/المبيعات وتوريدها للدولة؟"}, {"id": 67, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 11, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "السعر 107 دينار في الشكل (3) يمثل:", "options": ["سعر المشتري متضمناً الضريبة", "سعر البائع الصافي من الضريبة", "سعر التوازن قبل الضريبة", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقول إن 107 يمثل سعر المشتري متضمناً الضريبة، يسدد البائع منه الضريبة للحكومة.", "hint": "107 هو السعر الظاهر على الفاتورة الذي يدفعه المشتري شاملاً الضريبة."}, {"id": 68, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 12, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "السعر 97 دينار في الشكل (3) يمثل:", "options": ["سعر المشتري متضمناً الضريبة", "سعر البائع الصافي من الضريبة", "سعر التوازن قبل الضريبة", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول إن 97 يمثل سعر البائع صافياً من الضريبة، أي ما يستلمه بعد سداد الضريبة.", "hint": "97 هو ما يتبقى في يد البائع بعد خصم الـ 10 دنانير المسددة للحكومة."}, {"id": 69, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 13, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "للوقوف على توزيع العبء الضريبي نقارن سعر المشتري وسعر البائع بعد الضريبة بـ:", "options": ["ما كان عليه السعر قبل فرض الضريبة", "إيراد الحكومة", "الكمية قبل الضريبة فقط", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقارن سعر المشتري وسعر البائع بعد الضريبة بما كانا عليه قبل فرضها لمعرفة توزيع العبء.", "hint": "كيف نعرف كم زاد السعر على المشتري وكم نقص على البائع؟ بمقارنتهما بسعر التوازن الأصلي."}, {"id": 70, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 14, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "عند فرض ضريبة على سلعة معينة يسعى البائع عادة إلى:", "options": ["تحميل المستهلكين مبلغ الضريبة حماية لأرباحه", "تحمل الضريبة كاملة", "زيادة الكمية المعروضة", "ليس كل ما سبق"], "correct": 0, "explanation": "من الطبيعي أن يحاول البائع تحميل المستهلكين مبلغ الضريبة في سبيل حماية أرباحه من التناقص.", "hint": "ما رد الفعل الطبيعي للبائع لحماية أرباحه عند فرض ضريبة جديدة؟"}, {"id": 71, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 15, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في حالة الطلب المرن على السلعة موضع الضريبة، فإن زيادة سعرها بفرض سداد الضريبة تؤدي إلى:", "options": ["زيادة الإيراد الكلي للبائع", "نقصان الإيراد الكلي للبائع", "ثبات الإيراد الكلي", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يذكر أن رفع السعر في حالة الطلب المرن يؤدي إلى نقصان في الإيراد الكلي للبائع.", "hint": "تذكر قاعدة المرونة والإيراد: في الطلب المرن، رفع السعر يؤدي لانخفاض أم ارتفاع الإيراد الكلي؟"}, {"id": 72, "modelId": "p41", "modelName": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "page": 41, "qNum": 16, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في حالة الطلب المرن قد يفشل البائع في محاولته التخلص من عبء الضريبة، وينتهي به الأمر إلى:", "options": ["سداد الضريبة كاملة", "عدم سداد أي جزء منها", "سداد نصفها فقط", "ليس كل ما سبق"], "correct": 0, "explanation": "وبالتالي قد يفشل البائع في التخلص من العبء وينتهي به الأمر إلى سداد الضريبة كاملة من أرباحه (كما يكمل نص صفحة 42).", "hint": "إذا أدى رفع السعر لخسارة إيراد البائع بسبب مرونة الطلب، فهل ينجح بنقل العبء أم يتحمله؟"}, {"id": 73, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 1, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في حالة الطلب المرن قد ينتهي الأمر بالبائع إلى سداد الضريبة كاملة من:", "options": ["أرباحه", "أجور العمال", "جيب المشتري", "ليس كل ما سبق"], "correct": 0, "explanation": "أول سطر في الصفحة يكمل الجملة السابقة: يسدد البائع الضريبة كاملة من أرباحه.", "hint": "عندما يعجز البائع عن نقل الضريبة للمشتري، من أين يسددها؟"}, {"id": 74, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 2, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "إذا كان الطلب على السلعة غير مرن فإن زيادة سعرها تؤدي إلى:", "options": ["نقصان الإيراد الكلي للبائع", "زيادة الإيراد الكلي للمنتج أو البائع", "ثبات الإيراد الكلي", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول: إذا كان الطلب غير مرن فإن زيادة السعر تؤدي إلى زيادة الإيراد الكلي للمنتج أو البائع.", "hint": "في الطلب غير المرن، العلاقة بين السعر والإيراد الكلي طردية."}, {"id": 75, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 3, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في حالة الطلب غير المرن يمكن للمنتج أو البائع تحويل عبء الضريبة:", "options": ["كلياً أو جزئياً إلى المستهلكين", "إلى الحكومة", "لا يمكنه تحويلها", "ليس كل ما سبق"], "correct": 0, "explanation": "زيادة الإيراد الكلي تمكن البائع من تحويل عبء الضريبة كلياً أو جزئياً إلى المستهلكين.", "hint": "ارتفاع الإيراد الكلي عند رفع السعر يتيح للبائع تمرير العبء الضريبي لمن؟"}, {"id": 76, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 4, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في حالة السلعة ذات العرض المرن يمكن للمنتجين أو البائعين التهرب من الضريبة عن طريق:", "options": ["التحول إلى إنتاج سلع أخرى غير خاضعة لضريبة الإنتاج", "رفع الأسعار", "تخفيض الإنتاج فقط", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف ينص على إمكانية التهرب من الضريبة في حالة العرض المرن بالتحول إلى إنتاج سلع أخرى غير خاضعة لضريبة الإنتاج.", "hint": "العرض المرن يعني أن المنتج لديه بدائل إنتاجية سهلة؛ كيف يستغلها لتفادي الضريبة؟"}, {"id": 77, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 5, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "في حالة السلع ذات العرض غير المرن من المتوقع أن يتحمل المنتجون:", "options": ["الجزء الأصغر من عبء الضريبة", "الجزء الأكبر من عبء الضريبة", "لا شيء منها", "ليس كل ما سبق"], "correct": 1, "explanation": "في العرض غير المرن لا يجد المنتجون طريقة للتهرب من الضريبة، فمن المتوقع أن يتحملوا الجزء الأكبر من العبء.", "hint": "عدم مرونة العرض يعني صعوبة هروب المنتج لإنتاج سلع أخرى، فهل يتحمل الجزء الأكبر أم الأصغر؟"}, {"id": 78, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 6, "topic": "ضريبة الإنتاج وتوزيع العبء الضريبي", "text": "العامل الحاسم في تحديد أنصبة كل من البائع والمشتري في أي ضريبة تفرض على الإنتاج أو المبيعات هو:", "options": ["مرونات كل من الطلب والعرض", "حجم الإنتاج الكلي", "سعر التوازن", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقول: مرونات كل من الطلب والعرض تمثل العامل الحاسم في تحديد أنصبة البائع والمشتري.", "hint": "ما الخاصية الاقتصادية للعرض والطلب التي تحسم تقاسم العبء الضريبي بين الطرفين؟"}, {"id": 79, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 7, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب عديم المرونة تماماً يكون منحنى الطلب:", "options": ["أفقياً", "عمودياً", "موجب الانحدار", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف ينص على أن منحنى الطلب في هذه الحالة يكون عمودياً كما في الشكل (4).", "hint": "الطلب عديم المرونة تماماً يعني ثبات الكمية مهما تغير السعر، فكيف يُرسم خطه؟"}, {"id": 80, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 8, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب عديم المرونة تماماً يفترض أن منحنى عرض السلعة:", "options": ["عمودي", "أفقي", "اعتيادي ذو انحدار موجب", "ليس كل ما سبق"], "correct": 2, "explanation": "يفترض في هذا التحليل أن للسلعة منحنى عرض اعتيادياً ذا انحدار موجب.", "hint": "في تحليل الشكل (4)، ثبتنا حالة الطلب كعديم المرونة وافترضنا منحنى عرض طبيعي ذو ميل...؟"}, {"id": 81, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 9, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (4) يؤدي فرض الضريبة إلى انتقال:", "options": ["منحنى الطلب إلى أعلى", "منحنى العرض إلى أعلى بمقدار الضريبة", "منحنى العرض إلى أسفل", "ليس كل ما سبق"], "correct": 1, "explanation": "فرض الضريبة يؤدي إلى انتقال منحنى العرض إلى أعلى بمقدار الضريبة، من S1 إلى S2.", "hint": "الضريبة دائماً ترفع التكلفة فتنقل منحنى العرض للأعلى من S1 إلى S2."}, {"id": 82, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 10, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (4) يتحدد التوازن بعد فرض الضريبة بتقاطع:", "options": ["S1 مع D", "S2 مع D", "S1 مع S2", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول: يتحدد التوازن بعد الضريبة بتقاطع منحنى العرض S2 ومنحنى الطلب D.", "hint": "التوازن الجديد يحدث عند تقاطع منحنى الطلب D مع منحنى العرض الجديد بعد الضريبة."}, {"id": 83, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 11, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (4) يرتفع سعر التوازن بعد الضريبة:", "options": ["من P2 إلى P1", "من P1 إلى P2 بمقدار الضريبة للوحدة", "لا يتغير", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف ينص على أن سعر التوازن يرتفع بمقدار الضريبة للوحدة من P1 إلى P2.", "hint": "بما أن الطلب عمودي، فإن ارتفاع منحنى العرض بمقدار الضريبة يرفع السعر بنفس المقدار تماماً."}, {"id": 84, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 12, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب عديم المرونة تماماً يتحمل الضريبة:", "options": ["المشتري كاملة", "البائع كاملة", "مناصفة بينهما", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقول: المشتري يدفع الضريبة كاملة ولا يتحمل البائع أي جزء منها في هذه الحالة.", "hint": "المشتري مضطر لشراء نفس الكمية مهما ارتفع السعر، فمن يتحمل الضريبة كاملة؟"}, {"id": 85, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 13, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب عديم المرونة تماماً يزيد السعر الذي يدفعه المشتري بعد الضريبة عن السعر قبلها بمقدار:", "options": ["نصف الضريبة للوحدة", "الضريبة للوحدة كاملة", "صفر", "ليس كل ما سبق"], "correct": 1, "explanation": "السعر الذي يدفعه المشتري بعد الضريبة يزيد عن السعر قبلها بمقدار الضريبة للوحدة كاملة.", "hint": "قارن بين P2 و P1 في الشكل (4): الفرق بينهما يساوي الضريبة كاملة."}, {"id": 86, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 14, "topic": "حالات المرونة والعبء الضريبي", "text": "مثال على حالة الطلب عديم المرونة تماماً (الأدوية عديمة البدائل):", "options": ["الأنسولين بالنسبة لمرضى السكر", "المواد الغذائية الكمالية", "السيارات", "ليس كل ما سبق"], "correct": 0, "explanation": "تعليق الشكل (4) يضرب مثلاً بالأدوية عديمة البدائل كالأنسولين لمرضى السكر.", "hint": "فكر في دواء منقذ للحياة لا بديل عنه يشتريه المريض مهما كان سعره."}, {"id": 87, "modelId": "p42", "modelName": "صفحة 42 – الطلب عديم المرونة تماماً", "page": 42, "qNum": 15, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (4) تكون كمية التوازن بعد فرض الضريبة:", "options": ["أقل من Q1", "أكبر من Q1", "Q1 كما هي", "ليس كل ما سبق"], "correct": 2, "explanation": "منحنى الطلب عمودي عند Q1، فيقطعه العرض الجديد S2 عند Q1 نفسها، كما يظهر في الشكل (4).", "hint": "منحنى الطلب العمودي ثابت عند Q1؛ هل تتغير الكمية بعد انتقال العرض؟"}, {"id": 88, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 1, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب المرن تماماً يكون منحنى الطلب:", "options": ["رأسياً", "أفقياً", "سالب الانحدار", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يوضح في الشكل (5) أن منحنى الطلب في حالة الطلب المرن تماماً هو خط أفقي.", "hint": "الطلب المرن تماماً (Ed = ∞) يمثل سعراً واحداً ثابتاً، فما شكل خطه البياني؟"}, {"id": 89, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 2, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب المرن تماماً (الشكل 5) يتحمل الضريبة:", "options": ["المشتري كاملة", "البائع كاملة", "مناصفة بينهما", "ليس كل ما سبق"], "correct": 1, "explanation": "تعليق الشكل (5): يتحمل البائع الضريبة كاملة وينخفض سعره بمقدارها، ولا يسهم المشتري في تحملها.", "hint": "إذا رفع البائع السعر قرشاً واحداً سينصرف المشترون للبدائل؛ إذن من يتحمل الضريبة كاملة؟"}, {"id": 90, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 3, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب المرن تماماً فإن سعر التوازن بعد فرض الضريبة:", "options": ["يرتفع", "ينخفض", "لا يتغير عن مستواه قبل الضريبة", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يقول: لن يتغير سعر التوازن بعد فرض الضريبة عن مستواه قبلها، لأن الطلب أفقي.", "hint": "منحنى الطلب الأفقي يثبت سعر المشتري عند P1 مهما انتقل منحنى العرض."}, {"id": 91, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 4, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (5) ينتقل منحنى العرض بعد فرض الضريبة:", "options": ["من S2 إلى S1", "من S1 إلى S2 إلى أعلى بمقدار الضريبة للوحدة", "من D إلى S", "ليس كل ما سبق"], "correct": 1, "explanation": "يؤدي فرض الضريبة إلى انتقال منحنى العرض من S1 إلى S2 إلى أعلى بمقدار الضريبة للوحدة.", "hint": "فرض الضريبة يرفع التكلفة فينقل منحنى العرض من S1 إلى S2 للأعلى."}, {"id": 92, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 5, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (5) الكمية المتداولة بعد فرض الضريبة:", "options": ["تزداد من Q2 إلى Q1", "تنخفض من Q1 إلى Q2", "لا تتغير", "ليس كل ما سبق"], "correct": 1, "explanation": "في الشكل (5) يتقاطع S2 مع الطلب الأفقي عند Q2 وهي أقل من Q1، فتنخفض الكمية.", "hint": "انتقال العرض للأعلى على خط طلب أفقي يدفع نقطة التوازن يساراً نحو كمية أقل."}, {"id": 93, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 6, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب المرن تماماً يحصل البائع في النهاية، بعد دفع الضريبة للدولة، على السعر:", "options": ["P1", "P2", "أعلى من P1", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول: يحصل البائع على السعر P1 فيدفع منه الضريبة للدولة ويحصل في النهاية على P2 خالصاً من الضريبة.", "hint": "السعر السوقي بقي P1، وبعد أن يدفع البائع الضريبة منه يتبقى له السعر الأقل P2."}, {"id": 94, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 7, "topic": "حالات المرونة والعبء الضريبي", "text": "السبب في أن المشتري لا يتحمل أي جزء من الضريبة في حالة الطلب المرن تماماً:", "options": ["وجود بدائل عديدة غير خاضعة للضريبة يستهلكها المشتري", "عدم وجود بدائل", "ارتفاع دخل المشتري", "ليس كل ما سبق"], "correct": 0, "explanation": "تعليق الشكل (5): في حالة السلعة ذات البدائل العديدة يتمكن المشتري من استهلاك البدائل غير الخاضعة للضريبة فيتفادى عبئها.", "hint": "لماذا يملك المشتري القوة الكاملة لرفض أي زيادة في السعر في حالة الطلب المرن تماماً؟"}, {"id": 95, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 8, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض غير المرن تماماً يمثل منحنى العرض بخط:", "options": ["أفقي", "رأسي", "موجب الانحدار", "سالب الانحدار"], "correct": 1, "explanation": "الملف يقول إن العرض غير المرن تماماً يمثل بخط رأسي (الشكل 6).", "hint": "العرض غير المرن تماماً (ثابت الكمية مهما تغير السعر) يُرسم كخط...؟"}, {"id": 96, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 9, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض غير المرن تماماً (الشكل 6) يتحمل الضريبة:", "options": ["المشتري كاملة", "البائع كاملة", "مناصفة بينهما", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف ينص على أن المستهلك لا يتحمل أي جزء، وأن البائع يتحمل عبء الضريبة كاملاً بسبب انعدام مرونة العرض.", "hint": "الكمية المعروضة ثابتة لا يمكن تقليصها ولا نقلها لسلع أخرى؛ فمن يتحمل الضريبة؟"}, {"id": 97, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 10, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض غير المرن تماماً فإن السعر الذي يدفعه المستهلك بعد فرض الضريبة:", "options": ["يرتفع بمقدار الضريبة", "ينخفض", "يبقى P1 كما كان قبل الضريبة", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يقول إن المستهلك يدفع السعر (P1) الذي اعتاد دفعه قبل فرض الضريبة، فلا يتغير السعر.", "hint": "في الشكل (6)، هل يتغير تقاطع العرض الرأسي مع الطلب عند P1؟"}, {"id": 98, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 11, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض غير المرن تماماً تكون الكمية المتداولة بعد فرض الضريبة:", "options": ["أقل", "أكبر", "لا تتغير", "ليس كل ما سبق"], "correct": 2, "explanation": "العرض خط رأسي والمنحنى الجديد ينطبق على القديم تماماً، فيبقى التوازن عند Q1 نفسها (الشكل 6).", "hint": "بما أن منحنى العرض رأسي عند Q1، هل تتأثر الكمية المتداولة بفرض الضريبة؟"}, {"id": 99, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 12, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض غير المرن تماماً فإن منحنى العرض الجديد بعد الضريبة:", "options": ["ينتقل إلى أعلى بعيداً عن القديم", "ينطبق تماماً على منحنى العرض قبل فرض الضريبة", "يصبح أفقياً", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول إن الضريبة ترفع التكلفة وتنقل العرض إلى أعلى، لكن المنحنى الجديد ينطبق على منحنى العرض قبل الضريبة تماماً.", "hint": "عند رفع خط عمودي للأعلى بمسافة رأسية، أين يقع الخط الجديد بالنسبة للقديم؟"}, {"id": 100, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 13, "topic": "حالات المرونة والعبء الضريبي", "text": "يتحمل البائع عبء الضريبة كاملاً في حالة العرض غير المرن تماماً بسبب:", "options": ["انعدام مرونة العرض", "وجود بدائل للمشتري", "ارتفاع سعر التوازن", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقول إن البائع يتحمل عبء الضريبة كاملاً بسبب انعدام مرونة العرض.", "hint": "ما السبب الرئيسي الذي يجبر البائع على تحمل كامل الضريبة في الشكل (6)؟"}, {"id": 101, "modelId": "p43", "modelName": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "page": 43, "qNum": 14, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض غير المرن تماماً يكون السعر الصافي الذي يستلمه البائع (P2) بعد الضريبة:", "options": ["أعلى من P1", "أقل من P1 بمقدار الضريبة", "يساوي P1", "ليس كل ما سبق"], "correct": 1, "explanation": "البائع يبيع بالسعر (P1) ليسدد الضريبة للدولة ويستلم السعر (P2) صافياً من الضريبة، فيكون P2 أقل من P1 بمقدار الضريبة.", "hint": "البائع يبيع بالسعر P1 ثم يقتطع منه الضريبة للحكومة، فكيف يكون صافي ما يستلمه P2؟"}, {"id": 102, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 1, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (6) يعجز البائع عن تفادي الضريبة بالتحول إلى السلع البديلة في الإنتاج بسبب:", "options": ["عدم مرونة العرض", "مرونة الطلب", "ارتفاع الأسعار", "ليس كل ما سبق"], "correct": 0, "explanation": "تعليق الشكل (6): عجز البائع عن تفادي الضريبة بالتحول إلى السلع البديلة سببه عدم مرونة العرض.", "hint": "لماذا يعجز البائع في الشكل (6) عن التحول لإنتاج سلع بديلة غير خاضعة للضريبة؟"}, {"id": 103, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 2, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة الطلب الاعتيادي والعرض تام المرونة يكون منحنى العرض:", "options": ["رأسياً", "خطاً أفقياً عند سعر التوازن قبل الضريبة", "سالب الانحدار", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول إن منحنى العرض في هذه الحالة خط أفقي عند سعر التوازن قبل الضريبة.", "hint": "العرض تام المرونة (Es = ∞) يعني خطاً أفقياً عند سعر ثابت."}, {"id": 104, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 3, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض المرن تماماً (الشكل 7) يتحمل الضريبة كاملة:", "options": ["البائع", "المشتري", "مناصفة بينهما", "ليس كل ما سبق"], "correct": 1, "explanation": "تعليق الشكل (7): المشتري يتحمل الضريبة كاملة ويرتفع سعره بمقدارها، ولا يسهم البائع في تحملها.", "hint": "البائع مستعد لترك السوق فوراً إن انخفض صافي سعره، لذا يُحمّل الضريبة كاملة لمن؟"}, {"id": 105, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 4, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض المرن تماماً ينتقل منحنى العرض بعد فرض الضريبة من S1 إلى S2:", "options": ["إلى أعلى بمقدار الضريبة للوحدة", "إلى أسفل", "لا ينتقل", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقول: بعد فرض الضريبة ينتقل منحنى العرض (S1) إلى أعلى بمقدار الضريبة للوحدة إلى (S2).", "hint": "الضريبة ترفع الخط الأفقي للعرض من S1 إلى S2 نحو أي اتجاه؟"}, {"id": 106, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 5, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض المرن تماماً يزيد السعر الذي يدفعه المشتري بعد الضريبة (P2) على P1 بمقدار:", "options": ["نصف الضريبة", "الضريبة كاملة", "صفر", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول: يدفع المشتري بعد الضريبة السعر (P2) الذي يزيد على (P1) بمقدار الضريبة.", "hint": "الخط الأفقي للعرض ارتفع بمقدار الضريبة كاملة، فكم زاد سعر المشتري P2 فوق P1؟"}, {"id": 107, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 6, "topic": "حالات المرونة والعبء الضريبي", "text": "في حالة العرض المرن تماماً فإن السعر الصافي الذي يستلمه البائع بعد سداد الضريبة:", "options": ["يقل بمقدار الضريبة", "يعادل سعره قبل الضريبة", "يزيد بمقدار الضريبة", "ليس كل ما سبق"], "correct": 1, "explanation": "الملف يقول إن البائع يستلم سعراً صافياً بعد سداد الضريبة يعادل سعره قبل الضريبة.", "hint": "بعد أن يستلم البائع P2 ويدفع الضريبة (P2 − P1) للحكومة، كم يتبقى له؟"}, {"id": 108, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 7, "topic": "حالات المرونة والعبء الضريبي", "text": "السبب في أن البائع لا يساهم في تحمل الضريبة عندما يكون العرض مرناً تماماً:", "options": ["تمكنه من التحول إلى إنتاج أو بيع البدائل غير الخاضعة للضريبة", "عدم وجود بدائل", "انعدام مرونة الطلب", "ليس كل ما سبق"], "correct": 0, "explanation": "تعليق الشكل (7): يتمكن البائع من التحول إلى إنتاج أو بيع البدائل غير الخاضعة للضريبة لتفادي عبئها.", "hint": "لماذا لا يضطر البائع لتحمل أي جزء من الضريبة عندما يكون عرضه مرناً تماماً؟"}, {"id": 109, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 8, "topic": "حالات المرونة والعبء الضريبي", "text": "في الشكل (7) الكمية المتداولة بعد فرض الضريبة:", "options": ["تنخفض من Q1 إلى Q2", "تزداد", "لا تتغير", "ليس كل ما سبق"], "correct": 0, "explanation": "بعد انتقال العرض إلى S2 يتقاطع مع D عند Q2 وهي أقل من Q1، كما يظهر في الشكل (7).", "hint": "ارتفاع سعر المشتري من P1 إلى P2 على منحنى طلب اعتيادي يخفض الكمية من Q1 إلى Q2."}, {"id": 110, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 9, "topic": "حالات المرونة والعبء الضريبي", "text": "في أي من الحالات التالية يتحمل المشتري الضريبة كاملة؟", "options": ["الطلب المرن تماماً", "العرض غير المرن تماماً", "العرض المرن تماماً", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يقول: المشتري هو الذي يدفع الضريبة كاملة ولا يساهم البائع مطلقاً عندما يكون العرض تام المرونة. أما الخياران A وB فيتحمل فيهما البائع الضريبة.", "hint": "تذكر القاعدة الذهبية: الطرف «الأكثر مرونة» يهرب من الضريبة، والطرف «الأقل مرونة» يتحملها."}, {"id": 111, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 10, "topic": "حالات المرونة والعبء الضريبي", "text": "في أي من الحالات التالية يتحمل البائع الضريبة كاملة؟", "options": ["الطلب المرن تماماً", "العرض غير المرن تماماً", "A و B معاً", "ليس كل ما سبق"], "correct": 2, "explanation": "الملف يبين أن البائع يتحمل الضريبة كاملة في حالة الطلب المرن تماماً (الشكل 5)، وفي حالة العرض غير المرن تماماً (الشكل 6).", "hint": "في أي حالتين يكون البائع غير قادر على الهرب بينما المشتري قوي أو العرض جامد؟"}, {"id": 112, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 11, "topic": "حالات المرونة والعبء الضريبي", "text": "السعر الذي يدفعه المشتري لا يتغير بعد فرض الضريبة في حالة:", "options": ["الطلب المرن تماماً والعرض غير المرن تماماً", "العرض المرن تماماً", "الطلب غير المرن تماماً", "ليس كل ما سبق"], "correct": 0, "explanation": "في الحالتين يبقى سعر المشتري P1 كما كان قبل الضريبة (الشكلان 5 و6)، لأن البائع هو من يتحمل الضريبة.", "hint": "سعر المشتري لا يتغير في الحالتين اللتين يتحمل فيهما البائع الضريبة كاملة."}, {"id": 113, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 12, "topic": "حالات المرونة والعبء الضريبي", "text": "السعر الصافي الذي يستلمه البائع لا يتغير بعد فرض الضريبة في حالة:", "options": ["العرض المرن تماماً", "العرض غير المرن تماماً", "الطلب المرن تماماً", "ليس كل ما سبق"], "correct": 0, "explanation": "في العرض المرن تماماً يستلم البائع سعراً صافياً يعادل سعره قبل الضريبة، والمشتري يدفعها كاملة (الشكل 7).", "hint": "صافي سعر البائع لا يتغير في الحالة التي يهرب فيها البائع تماماً من العبء (العرض المرن تماماً)."}, {"id": 114, "modelId": "p44", "modelName": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "page": 44, "qNum": 13, "topic": "حالات المرونة والعبء الضريبي", "text": "عندما يكون العرض تام المرونة يتفادى البائع دفع الضريبة بالتحول إلى:", "options": ["إنتاج البدائل التي لم تفرض عليها الضريبة", "إنتاج السلعة نفسها بكميات أكبر", "تخفيض الأسعار", "ليس كل ما سبق"], "correct": 0, "explanation": "الملف يقول إن البائع في العرض تام المرونة في موقف يمكّنه من التحول إلى إنتاج البدائل التي لم تفرض عليها الضريبة.", "hint": "كيف يتفادى البائع دفع الضريبة في سوق عرضه تام المرونة؟"}];
+const MODELS = [{"id": "p37", "title": "صفحة 37 – المقدمة والحد الأعلى للأسعار", "badge": "صفحة 37", "count": 13, "desc": "13 سؤالاً يغطي تفاصيل المقدمة والحد الأعلى للأسعار"}, {"id": "p38", "title": "صفحة 38 – العجز والسوق السوداء وتوزيع السلع", "badge": "صفحة 38", "count": 13, "desc": "13 سؤالاً يغطي تفاصيل العجز والسوق السوداء وتوزيع السلع"}, {"id": "p39", "title": "صفحة 39 – نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور", "badge": "صفحة 39", "count": 14, "desc": "14 سؤالاً يغطي تفاصيل نجاح سياسة الحد الأعلى والحد الأدنى للأسعار والأجور"}, {"id": "p40", "title": "صفحة 40 – البطالة والسوق السوداء للعمل وضريبة الإنتاج", "badge": "صفحة 40", "count": 16, "desc": "16 سؤالاً يغطي تفاصيل البطالة والسوق السوداء للعمل وضريبة الإنتاج"}, {"id": "p41", "title": "صفحة 41 – الشكل (3) والأرقام وتوزيع العبء الضريبي", "badge": "صفحة 41", "count": 16, "desc": "16 سؤالاً يغطي تفاصيل الشكل (3) والأرقام وتوزيع العبء الضريبي"}, {"id": "p42", "title": "صفحة 42 – الطلب عديم المرونة تماماً", "badge": "صفحة 42", "count": 15, "desc": "15 سؤالاً يغطي تفاصيل الطلب عديم المرونة تماماً"}, {"id": "p43", "title": "صفحة 43 – الطلب المرن تماماً والعرض غير المرن تماماً", "badge": "صفحة 43", "count": 14, "desc": "14 سؤالاً يغطي تفاصيل الطلب المرن تماماً والعرض غير المرن تماماً"}, {"id": "p44", "title": "صفحة 44 – العرض المرن تماماً ومقارنة الحالات", "badge": "صفحة 44", "count": 13, "desc": "13 سؤالاً يغطي تفاصيل العرض المرن تماماً ومقارنة الحالات"}];
+const ARABIC_LETTERS = ['A', 'B', 'C', 'D'];
+const STORAGE_KEY = 'micro_econ_ch6_gov_policies_v3';
+
+let store = {
+  xp: 0,
+  bestStreak: 0,
+  totalAnswered: 0,
+  totalCorrect: 0,
+  mastered: [],
+  mistakes: [],
+  bookmarks: [],
+  modelBest: {},
+  history: [],
+  sound: true,
+  theme: 'dark',
+  fontScale: 1
+};
+
+function loadStore() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) store = { ...store, ...JSON.parse(raw) };
+  } catch (e) {}
+  applyPrefs();
+}
+function saveStore() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+}
+function applyPrefs() {
+  document.documentElement.setAttribute('data-theme', store.theme);
+  document.documentElement.style.setProperty('--font-scale', store.fontScale);
+  document.getElementById('btnTheme').textContent = store.theme === 'dark' ? '☀️' : '🌙';
+  document.getElementById('btnSound').textContent = store.sound ? '🔊' : '🔇';
+}
+
+let audioCtx = null;
+function playTone(type) {
+  if (!store.sound) return;
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const now = audioCtx.currentTime;
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain); gain.connect(audioCtx.destination);
+    if (type === 'correct') {
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(523.25, now);
+      osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.12);
+      gain.gain.setValueAtTime(0.13, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      osc.start(now); osc.stop(now + 0.24);
+    } else if (type === 'wrong') {
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(250, now);
+      osc.frequency.exponentialRampToValueAtTime(160, now + 0.2);
+      gain.gain.setValueAtTime(0.14, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+      osc.start(now); osc.stop(now + 0.25);
+    } else if (type === 'click') {
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(440, now);
+      gain.gain.setValueAtTime(0.05, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+      osc.start(now); osc.stop(now + 0.06);
+    } else if (type === 'finish') {
+      [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.connect(g); g.connect(audioCtx.destination);
+        o.type = 'sine';
+        o.frequency.setValueAtTime(freq, now + i * 0.085);
+        g.gain.setValueAtTime(0.1, now + i * 0.085);
+        g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.085 + 0.26);
+        o.start(now + i * 0.085); o.stop(now + i * 0.085 + 0.26);
+      });
+    }
+  } catch (e) {}
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(window._toastT);
+  window._toastT = setTimeout(() => t.classList.remove('show'), 2300);
+}
+
+function formatMath(str) {
+  return String(str).replace(/(Price Ceiling|Price Floor|Excise Tax|Per Unit Tax|Supply Price|OR3AQ3|R2R3AB|OR2BQ3|OR1EQ1|Q_D|Q_S|\(Q\s*=\s*\d+\s*,\s*P\s*=\s*\d+\)|\(W\d,\s*L[1sd]\)|\(Q[123]\s*[−-]\s*Q[123]\)|\(L[1sd]\s*[−-]\s*L[1sd]\)|\b(?:Q1|Q2|Q3|R1|R2|R3|P1|P2|S1|S2|W1|W2|W3|L1|Ls|Ld)\b)/g, '<span class="ltr-math">$1</span>');
+}
+
+function shuffleArr(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+function getRankInfo(xp) {
+  const levels = [
+    { min: 0, title: 'مبتدئ سياسات', lvl: 1, next: 150 },
+    { min: 150, title: 'محلل تسعير', lvl: 2, next: 350 },
+    { min: 350, title: 'خبير الحد الأعلى والأدنى', lvl: 3, next: 600 },
+    { min: 600, title: 'محلل العبء الضريبي', lvl: 4, next: 900 },
+    { min: 900, title: 'مستشار السياسات الاقتصادية', lvl: 5, next: 1200 },
+    { min: 1200, title: 'بروفيسور الاقتصاد الجزئي', lvl: 6, next: 1800 }
+  ];
+  let cur = levels[0];
+  for (const l of levels) if (xp >= l.min) cur = l;
+  const pct = cur.next > cur.min ? Math.min(100, Math.round(((xp - cur.min) / (cur.next - cur.min)) * 100)) : 100;
+  return { ...cur, pct };
+}
+
+function showView(name) {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.getElementById('view-' + name).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (name === 'home') renderHome();
+}
+
+function openModal(id) { document.getElementById(id).classList.add('open'); }
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+function toggleTheme() { store.theme = store.theme === 'dark' ? 'light' : 'dark'; applyPrefs(); saveStore(); }
+function toggleSound() { store.sound = !store.sound; applyPrefs(); saveStore(); showToast(store.sound ? '🔊 تم تفعيل الصوت' : '🔇 تم كتم الصوت'); }
+function cycleFont() {
+  const scales = [0.92, 1, 1.12, 1.24];
+  store.fontScale = scales[(scales.indexOf(store.fontScale) + 1) % scales.length];
+  applyPrefs(); saveStore();
+  showToast(`حجم الخط: ${Math.round(store.fontScale * 100)}%`);
+}
+
+// ==================== HOME RENDER ====================
+function renderHome() {
+  const r = getRankInfo(store.xp);
+  document.getElementById('rankBadge').textContent = `🏅 ${r.title} • المستوى ${r.lvl}`;
+  document.getElementById('xpLabel').textContent = `${store.xp} XP`;
+  document.getElementById('nextRankLabel').textContent = store.xp >= 1800 ? 'أعلى رتبة 👑' : `المستوى التالي: ${r.next} XP`;
+  document.getElementById('xpBar').style.width = r.pct + '%';
+
+  document.getElementById('stMastered').textContent = `${store.mastered.length}/${QUESTIONS.length}`;
+  const acc = store.totalAnswered ? Math.round((store.totalCorrect / store.totalAnswered) * 100) : 0;
+  document.getElementById('stAccuracy').textContent = acc + '%';
+  document.getElementById('stMistakes').textContent = store.mistakes.length;
+  document.getElementById('stStreak').textContent = `${store.bestStreak} 🔥`;
+  document.getElementById('pillMistakes').textContent = `${store.mistakes.length} خطأ`;
+  document.getElementById('pillSaved').textContent = `${store.bookmarks.length} محفوظ`;
+
+  document.getElementById('modelsGrid').innerHTML = MODELS.map(m => {
+    const best = store.modelBest[m.id] ?? null;
+    const pct = best !== null ? best : 0;
+    return `
+      <div class="model-card">
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+            <div class="model-name">${m.title}</div>
+            <span class="pill">${m.count} سؤال</span>
+          </div>
+          <div class="model-desc">${m.desc}</div>
+        </div>
+        <div>
+          <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--text-muted); margin-bottom:5px;">
+            <span>${m.badge}</span>
+            <span>${best !== null ? `أفضل نتيجة: <b style="color:var(--success)">${best}%</b>` : 'جاهز للاختبار'}</span>
+          </div>
+          <div class="mini-bar"><div style="width:${pct}%"></div></div>
+        </div>
+        <div style="display:flex; gap:7px;">
+          <button class="btn btn-gemini btn-sm" style="flex:1;" onclick="quickStartModel('${m.id}', 'gemini')">✦ ابدأ الاختبار</button>
+          <button class="btn btn-outline btn-sm" onclick="quickStartModel('${m.id}', 'exam')" title="امتحان بوقت بدون تصحيح فوري">⏱️ امتحان</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  const topics = [...new Set(QUESTIONS.map(q => q.topic))];
+  document.getElementById('topicButtons').innerHTML = topics.map(tp => {
+    const cnt = QUESTIONS.filter(q => q.topic === tp).length;
+    return `<button class="seg-btn" style="flex:0 1 auto; padding:8px 13px;" onclick="startTopicQuiz('${tp}')">${tp} <span style="opacity:0.7">(${cnt})</span></button>`;
+  }).join('');
+
+  const hl = document.getElementById('historyList');
+  if (!store.history.length) {
+    hl.innerHTML = `<div style="text-align:center; color:var(--text-muted); padding:14px; font-size:0.86rem;">لا توجد محاولات مسجلة بعد — اختر أي نموذج وابدأ الآن ✦</div>`;
+  } else {
+    hl.innerHTML = store.history.slice(0, 10).map(h => `
+      <div class="hist-item">
+        <div>
+          <div style="font-weight:800;">${h.title}</div>
+          <div style="font-size:0.74rem; color:var(--text-muted);">${h.date} • ${h.mode === 'exam' ? 'امتحان صامت' : 'نمط جيميني'} • ⏱️ ${formatTime(h.elapsed)}</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="font-weight:800;">${h.correct}/${h.total}</span>
+          <span class="pill ${h.pct >= 80 ? 'green' : h.pct >= 50 ? 'amber' : 'red'}">${h.pct}%</span>
+        </div>
+      </div>
+    `).join('');
+  }
+}
+
+// ==================== SETUP ====================
+let setupState = { mode: 'gemini', count: 'all', timer: 0 };
+
+function populateSelects() {
+  const setSrc = document.getElementById('setSource');
+  const studyMod = document.getElementById('studyModelFilter');
+  MODELS.forEach(m => {
+    setSrc.innerHTML += `<option value="${m.id}">${m.title} (${m.count} سؤال)</option>`;
+    studyMod.innerHTML += `<option value="${m.id}">${m.title} (${m.count})</option>`;
+  });
+  const studyTop = document.getElementById('studyTopicFilter');
+  [...new Set(QUESTIONS.map(q => q.topic))].forEach(tp => {
+    studyTop.innerHTML += `<option value="${tp}">${tp}</option>`;
+  });
+}
+
+function openCustomSetup() { openModal('setupModal'); }
+function selectSetupMode(m) {
+  setupState.mode = m;
+  document.getElementById('modeGeminiBtn').classList.toggle('active', m === 'gemini');
+  document.getElementById('modeExamBtn').classList.toggle('active', m === 'exam');
+}
+function selectSetupCount(c) {
+  setupState.count = c;
+  document.querySelectorAll('#countBtns .seg-btn').forEach(b => b.classList.toggle('active', String(b.dataset.c) === String(c)));
+}
+function selectSetupTimer(t) {
+  setupState.timer = t;
+  document.querySelectorAll('#timerBtns .seg-btn').forEach(b => b.classList.toggle('active', String(b.dataset.t) === String(t)));
+}
+
+function launchFromSetup() {
+  closeModal('setupModal');
+  const src = document.getElementById('setSource').value;
+  let pool = src === 'all' ? [...QUESTIONS] : QUESTIONS.filter(q => q.modelId === src);
+  const title = src === 'all' ? 'الاختبار الشامل — الفصل السادس (114 سؤال)' : MODELS.find(m => m.id === src).title;
+  if (document.getElementById('chkShuffleQ').checked) pool = shuffleArr(pool);
+  if (setupState.count !== 'all') pool = pool.slice(0, Math.min(pool.length, Number(setupState.count)));
+  let timerSec = 0;
+  if (setupState.timer === 'auto') timerSec = pool.length * 60;
+  else timerSec = Number(setupState.timer) * 60;
+
+  startQuiz({
+    title, modelId: src, mode: setupState.mode, questions: pool,
+    shuffleOptions: document.getElementById('chkShuffleO').checked, timerSec
+  });
+}
+
+function startAllGemini() {
+  startQuiz({ title: 'الاختبار الشامل — الفصل السادس (114 سؤال)', modelId: 'all', mode: 'gemini', questions: [...QUESTIONS], shuffleOptions: false, timerSec: 0 });
+}
+function quickStartModel(modelId, mode) {
+  const m = MODELS.find(x => x.id === modelId);
+  const pool = QUESTIONS.filter(q => q.modelId === modelId);
+  startQuiz({
+    title: m.title, modelId, mode, questions: pool, shuffleOptions: false,
+    timerSec: mode === 'exam' ? pool.length * 60 : 0
+  });
+}
+function startQuickRandom() {
+  startQuiz({ title: 'اختبار عشوائي سريع (20 سؤال)', modelId: 'random', mode: 'gemini', questions: shuffleArr(QUESTIONS).slice(0, 20), shuffleOptions: true, timerSec: 0 });
+}
+function startTopicQuiz(topic) {
+  startQuiz({ title: `موضوع: ${topic}`, modelId: 'topic_' + topic, mode: 'gemini', questions: shuffleArr(QUESTIONS.filter(q => q.topic === topic)), shuffleOptions: true, timerSec: 0 });
+}
+function startMistakesMode() {
+  if (!store.mistakes.length) { showToast('🎉 ممتاز! لا توجد لديك أخطاء حالياً.'); return; }
+  const pool = QUESTIONS.filter(q => store.mistakes.includes(q.id));
+  startQuiz({ title: `بنك الأخطاء (${pool.length} سؤال)`, modelId: 'mistakes', mode: 'gemini', questions: shuffleArr(pool), shuffleOptions: true, timerSec: 0 });
+}
+function startBookmarksMode() {
+  if (!store.bookmarks.length) { showToast('⭐ لم تحفظ أي سؤال بعد — اضغط "حفظ" أثناء الاختبار.'); return; }
+  const pool = QUESTIONS.filter(q => store.bookmarks.includes(q.id));
+  startQuiz({ title: `الأسئلة المحفوظة (${pool.length} سؤال)`, modelId: 'bookmarks', mode: 'gemini', questions: pool, shuffleOptions: false, timerSec: 0 });
+}
+
+// ==================== GEMINI QUIZ ENGINE ====================
+let quiz = null;
+let timerInterval = null;
+
+function startQuiz(cfg) {
+  stopTimer();
+  const prepared = cfg.questions.map(q => {
+    let opts = q.options.map((txt, idx) => ({ txt, isCorrect: idx === q.correct }));
+    const hasLetterRef = opts.some(o => /\b[A-D]\b/.test(o.txt));
+    if (cfg.shuffleOptions && !hasLetterRef) {
+      const lastTxt = opts[opts.length - 1].txt;
+      const pinLast = /(ليس كل ما سبق|كل ما سبق|ليس ما سبق|ليس ما ذكر)/.test(lastTxt);
+      if (pinLast) {
+        const lastOpt = opts.pop();
+        opts = [...shuffleArr(opts), lastOpt];
+      } else {
+        opts = shuffleArr(opts);
+      }
+    }
+    return {
+      ...q,
+      displayOptions: opts,
+      correctIdx: opts.findIndex(o => o.isCorrect),
+      userAns: null,
+      flagged: false,
+      hintShown: false,
+      struck: []
+    };
+  });
+
+  quiz = {
+    ...cfg,
+    items: prepared,
+    index: 0,
+    streak: 0,
+    okCount: 0,
+    errCount: 0,
+    startTime: Date.now(),
+    remainingSec: cfg.timerSec,
+    finished: false
+  };
+
+  document.getElementById('qzModelBadge').textContent = cfg.title;
+  const isGemini = cfg.mode === 'gemini';
+  document.getElementById('qzLiveOk').style.display = isGemini ? 'inline-flex' : 'none';
+  document.getElementById('qzLiveErr').style.display = isGemini ? 'inline-flex' : 'none';
+  document.getElementById('qzStreakBadge').style.display = 'none';
+
+  const tBox = document.getElementById('qzTimerBox');
+  if (cfg.timerSec > 0) {
+    tBox.style.display = 'inline-flex';
+    tBox.classList.remove('urgent');
+    document.getElementById('qzTimer').textContent = formatTime(quiz.remainingSec);
+    timerInterval = setInterval(() => {
+      quiz.remainingSec--;
+      document.getElementById('qzTimer').textContent = formatTime(Math.max(0, quiz.remainingSec));
+      if (quiz.remainingSec <= 120) tBox.classList.add('urgent');
+      if (quiz.remainingSec <= 0) {
+        stopTimer();
+        showToast('⏰ انتهى الوقت! تم عرض النتيجة.');
+        finishQuiz();
+      }
+    }, 1000);
+  } else {
+    tBox.style.display = 'none';
+  }
+
+  showView('quiz');
+  renderCurrentQuestion();
+}
+
+function stopTimer() { if (timerInterval) { clearInterval(timerInterval); timerInterval = null; } }
+
+function renderCurrentQuestion() {
+  const item = quiz.items[quiz.index];
+  const total = quiz.items.length;
+  const isGemini = quiz.mode === 'gemini';
+  const locked = isGemini && item.userAns !== null;
+  const answeredCount = quiz.items.filter(x => x.userAns !== null).length;
+
+  document.getElementById('qzLiveOk').textContent = `✓ ${quiz.okCount}`;
+  document.getElementById('qzLiveErr').textContent = `✕ ${quiz.errCount}`;
+  const stBadge = document.getElementById('qzStreakBadge');
+  if (isGemini && quiz.streak >= 2) {
+    stBadge.style.display = 'inline-flex';
+    stBadge.textContent = `🔥 ${quiz.streak}`;
+  } else {
+    stBadge.style.display = 'none';
+  }
+
+  document.getElementById('qzCounter').textContent = `${quiz.index + 1} / ${total}`;
+  document.getElementById('qzProgress').style.width = `${Math.round(((quiz.index + 1) / total) * 100)}%`;
+  document.getElementById('qzSubInfo').innerHTML = `<span>${item.modelName}</span> • <span>س${item.qNum}</span> • <span class="pill" style="padding:2px 8px;">${item.topic}</span>`;
+  document.getElementById('qzText').innerHTML = formatMath(item.text);
+
+  const bFlag = document.getElementById('btnFlag');
+  bFlag.classList.toggle('flagged', item.flagged);
+  bFlag.textContent = item.flagged ? '🚩 محدد للمراجعة' : '🚩 مراجعة';
+
+  const isSaved = store.bookmarks.includes(item.id);
+  const bSave = document.getElementById('btnBookmark');
+  bSave.classList.toggle('saved', isSaved);
+  bSave.textContent = isSaved ? '⭐ محفوظ' : '☆ حفظ';
+
+  // Render Gemini-style Option Cards with Inline Feedback & Explanation
+  const optBox = document.getElementById('qzOptions');
+  optBox.innerHTML = item.displayOptions.map((o, i) => {
+    let cls = 'gq-option';
+    let statusIcon = '';
+    let inlineFeedback = '';
+
+    if (locked) {
+      cls += ' locked';
+      if (i === item.correctIdx) {
+        cls += ' is-correct';
+        statusIcon = '<span style="color:var(--success)">✓</span>';
+        const userGotIt = item.userAns === item.correctIdx;
+        inlineFeedback = `
+          <div class="gq-inline-feedback">
+            <div class="gq-fb-divider"></div>
+            <div class="gq-fb-title">${userGotIt ? '✓ إجابة صحيحة!' : '✓ هذه هي الإجابة الصحيحة'}</div>
+            <div class="gq-fb-text">${formatMath(item.explanation)}</div>
+          </div>
+        `;
+      } else if (i === item.userAns) {
+        cls += ' is-wrong';
+        statusIcon = '<span style="color:var(--danger)">✕</span>';
+        inlineFeedback = `
+          <div class="gq-inline-feedback">
+            <div class="gq-fb-divider"></div>
+            <div class="gq-fb-title">✕ ليست هذه الإجابة الصحيحة</div>
+            <div class="gq-fb-text" style="color:var(--text-muted);">راجع الشرح الموضّح أسفل الإجابة الصحيحة باللون الأخضر.</div>
+          </div>
+        `;
+      } else {
+        cls += ' dimmed';
+      }
+    } else {
+      if (item.userAns === i) cls += ' selected';
+      if (item.struck.includes(i)) cls += ' struck';
+    }
+
+    return `
+      <div class="gq-option-row">
+        <div class="${cls}">
+          <button class="gq-option-btn" onclick="chooseOption(${i})" ${locked ? 'disabled' : ''}>
+            <span class="gq-option-main">
+              <span class="gq-letter">${ARABIC_LETTERS[i]}</span>
+              <span class="gq-opt-text">${formatMath(o.txt)}</span>
+            </span>
+            <span class="gq-status-icon">${statusIcon}</span>
+          </button>
+          ${inlineFeedback}
+        </div>
+        ${!locked ? `<button class="strike-btn ${item.struck.includes(i) ? 'active' : ''}" onclick="toggleStrike(${i})" title="شطب واستبعاد هذا الخيار">✕</button>` : ''}
+      </div>
+    `;
+  }).join('');
+
+  // Hint Area (hide in silent exam mode, show in Gemini mode before answering or if already opened)
+  const hintArea = document.getElementById('qzHintArea');
+  const hintBox = document.getElementById('qzHintBox');
+  const hintBtnTxt = document.getElementById('hintBtnTxt');
+  if (isGemini) {
+    hintArea.style.display = 'block';
+    hintBox.innerHTML = `<b>💡 تلميح:</b> ${formatMath(item.hint)}`;
+    hintBox.classList.toggle('open', item.hintShown);
+    hintBtnTxt.textContent = item.hintShown ? 'إخفاء التلميح' : 'عرض تلميح';
+  } else {
+    hintArea.style.display = 'none';
+  }
+
+  // Footer
+  document.getElementById('btnPrev').disabled = quiz.index === 0;
+  const isLast = quiz.index === total - 1;
+  document.getElementById('btnNext').style.display = isLast ? 'none' : 'inline-flex';
+  document.getElementById('btnFinish').style.display = (isLast || answeredCount === total) ? 'inline-flex' : 'none';
+}
+
+function chooseOption(idx) {
+  const item = quiz.items[quiz.index];
+  if (quiz.mode === 'gemini' && item.userAns !== null) return;
+
+  item.userAns = idx;
+  item.struck = item.struck.filter(x => x !== idx);
+
+  if (quiz.mode === 'gemini') {
+    const ok = idx === item.correctIdx;
+    store.totalAnswered++;
+    if (ok) {
+      store.totalCorrect++;
+      store.xp += 10;
+      quiz.okCount++;
+      quiz.streak++;
+      if (quiz.streak > store.bestStreak) store.bestStreak = quiz.streak;
+      if (!store.mastered.includes(item.id)) store.mastered.push(item.id);
+      store.mistakes = store.mistakes.filter(id => id !== item.id);
+      playTone('correct');
+    } else {
+      quiz.errCount++;
+      quiz.streak = 0;
+      if (!store.mistakes.includes(item.id)) store.mistakes.push(item.id);
+      playTone('wrong');
+    }
+    saveStore();
+    renderCurrentQuestion();
+  } else {
+    playTone('click');
+    renderCurrentQuestion();
+  }
+}
+
+function toggleHint() {
+  const item = quiz.items[quiz.index];
+  item.hintShown = !item.hintShown;
+  renderCurrentQuestion();
+}
+
+function toggleStrike(idx) {
+  const item = quiz.items[quiz.index];
+  if (item.struck.includes(idx)) item.struck = item.struck.filter(x => x !== idx);
+  else item.struck.push(idx);
+  renderCurrentQuestion();
+}
+
+function toggleFlag() {
+  quiz.items[quiz.index].flagged = !quiz.items[quiz.index].flagged;
+  renderCurrentQuestion();
+}
+
+function toggleBookmark() {
+  const id = quiz.items[quiz.index].id;
+  if (store.bookmarks.includes(id)) {
+    store.bookmarks = store.bookmarks.filter(x => x !== id);
+    showToast('تمت الإزالة من المحفوظات');
+  } else {
+    store.bookmarks.push(id);
+    showToast('⭐ تم حفظ السؤال في المفضلة');
+  }
+  saveStore();
+  renderCurrentQuestion();
+}
+
+function prevQ() { if (quiz.index > 0) { quiz.index--; renderCurrentQuestion(); } }
+function nextQ() { if (quiz.index < quiz.items.length - 1) { quiz.index++; renderCurrentQuestion(); } }
+
+function openQMap() {
+  document.getElementById('qmapGrid').innerHTML = quiz.items.map((it, idx) => {
+    let cls = 'qmap-cell';
+    if (idx === quiz.index) cls += ' current';
+    if (it.flagged) cls += ' flagged';
+    if (it.userAns !== null) {
+      if (quiz.mode === 'gemini') cls += (it.userAns === it.correctIdx ? ' correct' : ' wrong');
+      else cls += ' answered';
+    }
+    return `<button class="${cls}" onclick="jumpToQ(${idx})">${idx + 1}</button>`;
+  }).join('');
+  openModal('qmapModal');
+}
+
+function jumpToQ(idx) { quiz.index = idx; closeModal('qmapModal'); renderCurrentQuestion(); }
+
+function requestFinishQuiz() {
+  const total = quiz.items.length;
+  const answered = quiz.items.filter(x => x.userAns !== null).length;
+  const unanswered = total - answered;
+  const flagged = quiz.items.filter(x => x.flagged).length;
+  if (unanswered === 0 && flagged === 0) { finishQuiz(); return; }
+
+  let msg = `أجبت على <b>${answered}</b> من أصل <b>${total}</b> سؤال.`;
+  if (unanswered > 0) msg += `<br>⚠️ بقي <b>${unanswered}</b> سؤال لم تُجب عليه بعد.`;
+  if (flagged > 0) msg += `<br>🚩 لديك <b>${flagged}</b> سؤال محدد للمراجعة.`;
+  msg += `<br><br>هل تريد إنهاء الاختبار وعرض التقرير النهائي؟`;
+  document.getElementById('submitSummary').innerHTML = msg;
+  openModal('submitModal');
+}
+
+function confirmExitQuiz() {
+  if (confirm('هل تريد الخروج والعودة للرئيسية؟')) { stopTimer(); quiz = null; showView('home'); }
+}
+function goHomeConfirm() {
+  if (quiz && !quiz.finished && document.getElementById('view-quiz').classList.contains('active')) confirmExitQuiz();
+  else showView('home');
+}
+
+// ==================== FINISH & RESULTS ====================
+function finishQuiz() {
+  stopTimer();
+  quiz.finished = true;
+  const elapsed = Math.max(1, Math.round((Date.now() - quiz.startTime) / 1000));
+  let correct = 0, wrong = 0, skip = 0;
+
+  quiz.items.forEach(item => {
+    if (item.userAns === null) skip++;
+    else if (item.userAns === item.correctIdx) {
+      correct++;
+      if (quiz.mode === 'exam') {
+        store.totalAnswered++; store.totalCorrect++; store.xp += 12;
+        if (!store.mastered.includes(item.id)) store.mastered.push(item.id);
+        store.mistakes = store.mistakes.filter(id => id !== item.id);
+      }
+    } else {
+      wrong++;
+      if (quiz.mode === 'exam') {
+        store.totalAnswered++;
+        if (!store.mistakes.includes(item.id)) store.mistakes.push(item.id);
+      }
+    }
+  });
+
+  const total = quiz.items.length;
+  const pct = Math.round((correct / total) * 100);
+  if (MODELS.some(m => m.id === quiz.modelId)) {
+    const prevBest = store.modelBest[quiz.modelId] ?? -1;
+    if (pct > prevBest) store.modelBest[quiz.modelId] = pct;
+  }
+
+  store.history.unshift({
+    title: quiz.title, mode: quiz.mode, correct, total, pct, elapsed,
+    date: new Date().toLocaleString('ar-IQ', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' })
+  });
+  store.history = store.history.slice(0, 15);
+  saveStore();
+  playTone('finish');
+
+  const grade = pct >= 90 ? 'امتياز 🏆' : pct >= 80 ? 'جيد جداً 🌟' : pct >= 70 ? 'جيد 👍' : pct >= 60 ? 'متوسط 👌' : pct >= 50 ? 'مقبول ✅' : 'يحتاج مراجعة 📖';
+  document.getElementById('resPct').textContent = pct + '%';
+  document.getElementById('resGrade').textContent = grade;
+  document.getElementById('resTitle').textContent = quiz.title;
+  document.getElementById('resSub').textContent = `النتيجة: ${correct} من ${total} • متوسط الزمن لكل سؤال: ${Math.round(elapsed / total)} ثانية`;
+
+  const ring = document.getElementById('resRing');
+  const circ = 364.42;
+  ring.style.stroke = pct >= 70 ? 'var(--success)' : pct >= 50 ? 'var(--warning)' : 'var(--danger)';
+  setTimeout(() => { ring.style.strokeDashoffset = circ - (circ * pct) / 100; }, 80);
+
+  document.getElementById('resCorrect').textContent = correct;
+  document.getElementById('resWrong').textContent = wrong;
+  document.getElementById('resSkip').textContent = skip;
+  document.getElementById('resTime').textContent = formatTime(elapsed);
+  document.getElementById('btnRetryWrong').style.display = (wrong + skip) > 0 ? 'inline-flex' : 'none';
+
+  const topicMap = {};
+  quiz.items.forEach(it => {
+    if (!topicMap[it.topic]) topicMap[it.topic] = { c: 0, t: 0 };
+    topicMap[it.topic].t++;
+    if (it.userAns === it.correctIdx) topicMap[it.topic].c++;
+  });
+  document.getElementById('resTopics').innerHTML = Object.entries(topicMap).map(([tp, v]) => {
+    const p = Math.round((v.c / v.t) * 100);
+    return `
+      <div style="margin-bottom:10px;">
+        <div style="display:flex; justify-content:space-between; font-size:0.84rem; font-weight:700; margin-bottom:4px;">
+          <span>${tp}</span><span>${v.c}/${v.t} (${p}%)</span>
+        </div>
+        <div class="mini-bar" style="height:8px;"><div style="width:${p}%; background:${p>=70?'var(--success)':p>=50?'var(--warning)':'var(--danger)'}"></div></div>
+      </div>
+    `;
+  }).join('');
+
+  document.querySelectorAll('#resFilters .ftab').forEach((b, i) => b.classList.toggle('active', i === 0));
+  renderResultReview('all');
+  showView('result');
+}
+
+function filterResults(type, btn) {
+  document.querySelectorAll('#resFilters .ftab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderResultReview(type);
+}
+
+function renderResultReview(filter) {
+  const list = document.getElementById('resReviewList');
+  const filtered = quiz.items.map((it, i) => ({ it, i })).filter(({ it }) => {
+    if (filter === 'all') return true;
+    if (filter === 'correct') return it.userAns === it.correctIdx;
+    if (filter === 'wrong') return it.userAns !== null && it.userAns !== it.correctIdx;
+    if (filter === 'skip') return it.userAns === null;
+    if (filter === 'flagged') return it.flagged;
+    return true;
+  });
+
+  if (!filtered.length) {
+    list.innerHTML = `<div style="text-align:center; color:var(--text-muted); padding:18px;">لا توجد أسئلة ضمن هذا التصنيف.</div>`;
+    return;
+  }
+
+  list.innerHTML = filtered.map(({ it, i }) => {
+    const isSkip = it.userAns === null;
+    const isOk = !isSkip && it.userAns === it.correctIdx;
+    const cls = isOk ? 'r-correct' : isSkip ? 'r-skip' : 'r-wrong';
+    const userTxt = isSkip ? '<span style="color:var(--warning)">لم تتم الإجابة</span>'
+      : `<span style="color:${isOk ? 'var(--success)' : 'var(--danger)'}">${ARABIC_LETTERS[it.userAns]} — ${formatMath(it.displayOptions[it.userAns].txt)}</span>`;
+    const corTxt = `<span style="color:var(--success); font-weight:800;">${ARABIC_LETTERS[it.correctIdx]} — ${formatMath(it.displayOptions[it.correctIdx].txt)}</span>`;
+
+    return `
+      <div class="review-item ${cls}">
+        <div style="display:flex; justify-content:space-between; font-size:0.76rem; color:var(--text-muted); margin-bottom:6px;">
+          <span><b>س${i + 1}</b> • ${it.modelName} (س${it.qNum})</span>
+          <span>${it.flagged ? '🚩 ' : ''}${isOk ? '✅ صحيح' : isSkip ? '⚠️ متروك' : '❌ خطأ'}</span>
+        </div>
+        <div style="font-weight:800; font-size:0.95rem; margin-bottom:8px;">${formatMath(it.text)}</div>
+        <div style="font-size:0.85rem; margin-bottom:4px;"><b>إجابتك:</b> ${userTxt}</div>
+        ${!isOk ? `<div style="font-size:0.85rem; margin-bottom:6px;"><b>الإجابة الصحيحة:</b> ${corTxt}</div>` : ''}
+        <div style="font-size:0.83rem; color:var(--text-muted); background:rgba(148,163,184,0.08); padding:9px 11px; border-radius:10px; margin-top:6px;">
+          💡 <b>الشرح:</b> ${formatMath(it.explanation)}
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function retrySameQuiz() {
+  startQuiz({ title: quiz.title, modelId: quiz.modelId, mode: quiz.mode, questions: quiz.questions, shuffleOptions: quiz.shuffleOptions, timerSec: quiz.timerSec });
+}
+function retryWrongOnly() {
+  const wrongQs = quiz.items.filter(it => it.userAns !== it.correctIdx).map(it => QUESTIONS.find(q => q.id === it.id));
+  if (!wrongQs.length) return;
+  startQuiz({ title: `إعادة الأخطاء (${wrongQs.length} سؤال)`, modelId: 'retry_wrong', mode: 'gemini', questions: wrongQs, shuffleOptions: true, timerSec: 0 });
+}
+
+// ==================== STUDY BANK ====================
+let showStudyAnswers = true;
+
+function openStudyView() {
+  if (quiz && !quiz.finished && document.getElementById('view-quiz').classList.contains('active')) {
+    if (!confirm('الانتقال لبنك الأسئلة سيُنهي الاختبار الحالي، متابعة؟')) return;
+    stopTimer(); quiz = null;
+  }
+  showView('study');
+  renderStudyBank();
+}
+
+function toggleStudyAnswers() {
+  showStudyAnswers = !showStudyAnswers;
+  document.getElementById('btnToggleStudyAns').textContent = showStudyAnswers ? '👁️ إخفاء الإجابات' : '👁️ إظهار الإجابات';
+  renderStudyBank();
+}
+
+function renderStudyBank() {
+  const qStr = document.getElementById('studySearch').value.trim().toLowerCase();
+  const mF = document.getElementById('studyModelFilter').value;
+  const tF = document.getElementById('studyTopicFilter').value;
+
+  const list = QUESTIONS.filter(q => {
+    if (mF !== 'all' && q.modelId !== mF) return false;
+    if (tF !== 'all' && q.topic !== tF) return false;
+    if (qStr) return (q.text + ' ' + q.options.join(' ') + ' ' + q.explanation + ' ' + q.topic).toLowerCase().includes(qStr);
+    return true;
+  });
+
+  document.getElementById('studyCountInfo').textContent = `عرض ${list.length} من أصل ${QUESTIONS.length} سؤال`;
+  const box = document.getElementById('studyList');
+  if (!list.length) { box.innerHTML = `<div class="card" style="text-align:center; color:var(--text-muted);">لا توجد نتائج مطابقة.</div>`; return; }
+
+  box.innerHTML = list.map(q => {
+    const isSaved = store.bookmarks.includes(q.id);
+    return `
+      <div class="card" style="padding:15px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px; flex-wrap:wrap;">
+          <span class="pill">${q.modelName} • س${q.qNum}</span>
+          <div style="display:flex; align-items:center; gap:6px;">
+            <span style="font-size:0.75rem; color:var(--text-muted); font-weight:700;">${q.topic}</span>
+            <button class="tool-chip ${isSaved ? 'saved' : ''} no-print" onclick="toggleBookmarkStudy(${q.id})">${isSaved ? '⭐' : '☆'}</button>
+          </div>
+        </div>
+        <div style="font-weight:800; font-size:0.98rem; margin-bottom:10px;">${formatMath(q.text)}</div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:7px; margin-bottom:${showStudyAnswers ? '10px' : '0'};">
+          ${q.options.map((op, i) => `
+            <div style="padding:8px 11px; border-radius:10px; font-size:0.86rem; font-weight:700; border:1px solid ${showStudyAnswers && i === q.correct ? 'var(--success-border)' : 'var(--border)'}; background:${showStudyAnswers && i === q.correct ? 'var(--success-bg)' : 'transparent'};">
+              <span style="color:var(--primary); margin-left:4px;">${ARABIC_LETTERS[i]}-</span> ${formatMath(op)} ${showStudyAnswers && i === q.correct ? '✓' : ''}
+            </div>
+          `).join('')}
+        </div>
+        ${showStudyAnswers ? `<div style="font-size:0.83rem; color:var(--text-muted); background:rgba(77,163,255,0.08); padding:9px 12px; border-radius:10px; border-right:3px solid var(--primary);">💡 <b>الشرح:</b> ${formatMath(q.explanation)}</div>` : ''}
+      </div>
+    `;
+  }).join('');
+}
+
+function toggleBookmarkStudy(id) {
+  if (store.bookmarks.includes(id)) store.bookmarks = store.bookmarks.filter(x => x !== id);
+  else store.bookmarks.push(id);
+  saveStore(); renderStudyBank();
+}
+
+function resetAllData() {
+  if (!confirm('هل تريد مسح جميع النقاط وسجل الأخطاء والمحاولات؟')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  store = { xp: 0, bestStreak: 0, totalAnswered: 0, totalCorrect: 0, mastered: [], mistakes: [], bookmarks: [], modelBest: {}, history: [], sound: store.sound, theme: store.theme, fontScale: store.fontScale };
+  saveStore(); renderHome(); showToast('🗑️ تم تصفير التقدم');
+}
+
+document.addEventListener('keydown', (e) => {
+  if (!quiz || quiz.finished || !document.getElementById('view-quiz').classList.contains('active')) return;
+  if (document.querySelector('.modal-backdrop.open')) return;
+  if (['1', '2', '3', '4'].includes(e.key)) chooseOption(Number(e.key) - 1);
+  else if (e.key === 'ArrowLeft') nextQ();
+  else if (e.key === 'ArrowRight') prevQ();
+  else if (e.key.toLowerCase() === 'h' && quiz.mode === 'gemini') toggleHint();
+  else if (e.key.toLowerCase() === 'f') toggleFlag();
+});
+
+loadStore();
+populateSelects();
+renderHome();
+</script>
+</body>
+</html>
